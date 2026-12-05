@@ -6,9 +6,12 @@ preview='--preview' in sys.argv
 hashes=set()
 for p in (ROOT/'site').rglob('*.html'):
  text=p.read_text()
- if preview:
-  text=re.sub(r'<meta name="robots" content="[^"]+">','<meta name="robots" content="noindex,nofollow">',text)
-  p.write_text(text)
+ def robots(match):
+  indexable=match.group(1)=='true'
+  value='noindex,nofollow' if preview else 'index,follow,max-image-preview:large' if indexable else 'noindex,follow'
+  return '<meta name="robots" data-indexable="'+match.group(1)+'" content="'+value+'">'
+ text=re.sub(r'<meta name="robots" data-indexable="(true|false)" content="[^"]+">',robots,text)
+ p.write_text(text)
  for script in re.findall(r'<script type="application/ld\+json">(.*?)</script>',text):
   hashes.add("'sha256-"+base64.b64encode(hashlib.sha256(script.encode()).digest()).decode()+"'")
 csp="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; script-src 'self' "+' '.join(sorted(hashes))+"; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"

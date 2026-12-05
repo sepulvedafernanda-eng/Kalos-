@@ -45,6 +45,6 @@ for field in ['nombre','empresa','cargo','email','telefono','rubro','tipo','serv
 for marker in ['data-netlify="true"','method="POST"','action="/gracias/"','netlify-honeypot="bot-field"']:
  if marker not in form:errors.append('Missing Netlify marker '+marker)
 if "'unsafe-inline'" in headers or "'unsafe-eval'" in headers:errors.append('Unsafe CSP')
-result={'pages':len(pages),'internal_links_and_assets':links,'errors':errors,'total_static_bytes':sum(p.stat().st_size for p in SITE.rglob('*') if p.is_file()),'image_bytes':(SITE/'images/industria-alimentaria.webp').stat().st_size}
+result={'pages':len(pages),'internal_links_and_assets':links,'errors':errors,'total_static_bytes':sum(p.stat().st_size for p in SITE.rglob('*') if p.is_file()),'image_bytes':sum(p.stat().st_size for p in (SITE/'images').glob('*.webp'))}
 print(json.dumps(result,ensure_ascii=False,indent=2))
 raise SystemExit(bool(errors))
