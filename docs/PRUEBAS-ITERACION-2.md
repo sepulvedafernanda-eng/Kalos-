@@ -39,7 +39,7 @@ La ejecución local de Lighthouse no pudo iniciar Chrome desde el entorno restri
 
 Primera medición del inicio, commit `c75e137`: rendimiento **92**, accesibilidad **100**, buenas prácticas **100**, SEO **100**. [Ejecución verificable](https://github.com/sepulvedafernanda-eng/Kalos-/actions/runs/47457606144).
 
-La auditoría encontró un nombre accesible que no coincidía con el texto visible y oportunidades de entrega de imágenes. Se ajustaron las etiquetas y se incorporaron variantes WebP responsivas. La siguiente ejecución vuelve a medir el inicio y revisa también accesibilidad, buenas prácticas y SEO de contacto y formación.
+La auditoría encontró un nombre accesible que no coincidía con el texto visible y oportunidades de entrega de imágenes. Se ajustaron las etiquetas y se incorporaron variantes WebP responsivas. La ejecución final del commit `f722a7f` obtuvo **100 en rendimiento, accesibilidad, buenas prácticas y SEO del inicio**. Contacto y Formación obtuvieron **100 en accesibilidad, buenas prácticas y SEO**. La discrepancia entre texto visible y nombre accesible ya no aparece. [Ejecución final](https://github.com/sepulvedafernanda-eng/Kalos-/actions/runs/47458464555); resumen en `docs/lighthouse-iteracion-2.json`.
 
 Un puntaje de accesibilidad no certifica conformidad WCAG completa. Falta validación con usuarios, lector de pantalla y dispositivos físicos. Core Web Vitals requieren datos de campo. El servidor de prueba del runner no aplica compresión ni caché de Netlify.
 
@@ -49,8 +49,12 @@ Deploy Preview confirmado con estado exitoso y HTTP 200 en inicio, contacto, Ser
 
 Se mantienen cabeceras CSP, HSTS, X-Content-Type-Options, X-Frame-Options y política de permisos. No hay claves, píxeles publicitarios, gestores de etiquetas ni webhooks en cliente.
 
-La consola del navegador con extensiones incluye mensajes ajenos de Zotero; el preview puede bloquear la barra incrustada de Netlify mediante la CSP restrictiva. Estos mensajes no se resuelven debilitando la protección del sitio. Queda por registrar la revisión final de consola de las páginas actualizadas.
+La consola del navegador con extensiones incluye mensajes ajenos de Zotero; el preview puede bloquear la barra incrustada de Netlify mediante la CSP restrictiva. Estos mensajes no se resuelven debilitando la protección del sitio. La revisión final de consola del inicio del preview con la barra de Netlify oculta devolvió cero mensajes de error o advertencia. Para una revisión visual limpia se usa el parámetro documentado `?ntl-drawer-state=hidden`, sin debilitar la CSP ni cambiar permisos de la cuenta.
 
 ## Integraciones pendientes
 
 Recepción en Netlify verificada. Pendientes: notificación automática al destinatario que confirme la titular; CRM/n8n; agenda con confirmación real; configuración de analítica/publicidad y consentimiento; verificación de Search Console. No se activan herramientas comerciales nuevas.
+
+## Cierre
+
+Se confirmó que `main` permanece en `36049342f88477799c77fffd341f52414a2fbc72`. La versión de código verificada es `f722a7fa1e36217b5fba73ffe25be31ab76c7ea7`, con Deploy Preview exitoso. Los registros técnicos finales se agregan mediante un commit documental sin reconstruir ni publicar el sitio.
