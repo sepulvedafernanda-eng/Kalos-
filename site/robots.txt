@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /gracias/
+Sitemap: https://kalos-consultora.netlify.app/sitemap.xml

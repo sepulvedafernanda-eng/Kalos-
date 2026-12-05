@@ -1,31 +1,16 @@
-# Kalos SpA — Landing pública
+# KALOS SpA — Rediseño v2
 
-Versión regenerada v9.
+Sitio estático sin dependencias frontend. Publicación Netlify: `site`.
 
-## Contacto
+```sh
+python3 scripts/build.py
+python3 scripts/security.py
+python3 scripts/verify.py
+python3 -m http.server 8080 --directory site
+```
 
-La llamada principal dirige a WhatsApp. El correo electrónico se presenta debajo como alternativa de contacto.
+Abrir http://localhost:8080/. El formulario local no envía datos; requiere Netlify Forms habilitado.
 
-## Dirección profesional
+Ver `docs/REDISENO.md` para diagnóstico, arquitectura, diseño, edición de contenidos e integraciones pendientes. Ver `docs/PRUEBAS.md` para resultados y límites de verificación.
 
-La presentación institucional está centrada en Fernanda Sepúlveda como Directora Ejecutiva y Técnica. Las competencias destacadas se basan en su perfil profesional público de LinkedIn.
-
-## Partners estratégicos
-
-La oferta incorpora una línea diferenciada de servicios TI, seguridad de la información, ISO 27001, continuidad operacional y protección de datos personales, desarrollada mediante partners estratégicos.
-
-## Seguridad y privacidad
-
-- El CSS y las tipografías están alojados dentro del paquete; la página no depende de Google Fonts.
-- Se incluye una política CSP estricta y cabeceras contra clickjacking, detección MIME y acceso innecesario a cámara, micrófono, ubicación, pagos y USB.
-- Netlify, Cloudflare Pages y Firebase cuentan con configuración equivalente de cabeceras.
-- HSTS queda activo al publicar en un dominio servido mediante HTTPS. Los proveedores indicados entregan HTTPS y redirección segura en sus configuraciones normales.
-
-## Netlify
-Publicar el proyecto usando `site` como carpeta de publicación.
-
-## Cloudflare Pages
-Usar `site` como directorio de salida/publicación.
-
-## Firebase Hosting
-El archivo `firebase.json` ya apunta a `site`.
+Rama de revisión: `redesign/kalos-v2`. No fusionar ni publicar en producción hasta aprobación.

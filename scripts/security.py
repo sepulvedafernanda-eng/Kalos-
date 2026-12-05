@@ -1,0 +1,23 @@
+"""Generate consistent CSP hashes and preview indexing protection after each build."""
+from pathlib import Path
+import base64, hashlib, json, re, sys
+ROOT=Path(__file__).resolve().parents[1]
+preview='--preview' in sys.argv
+hashes=set()
+for p in (ROOT/'site').rglob('*.html'):
+ text=p.read_text()
+ if preview:
+  text=re.sub(r'<meta name="robots" content="[^"]+">','<meta name="robots" content="noindex,nofollow">',text)
+  p.write_text(text)
+ for script in re.findall(r'<script type="application/ld\+json">(.*?)</script>',text):
+  hashes.add("'sha256-"+base64.b64encode(hashlib.sha256(script.encode()).digest()).decode()+"'")
+csp="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; script-src 'self' "+' '.join(sorted(hashes))+"; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+p=ROOT/'netlify.toml';p.write_text(re.sub(r'Content-Security-Policy = ".*?"','Content-Security-Policy = "'+csp+'"',p.read_text()))
+p=ROOT/'site/_headers';text=re.sub(r'Content-Security-Policy: .*','Content-Security-Policy: '+csp,p.read_text());text=re.sub(r'\n  X-Robots-Tag: .*','',text)
+if preview:text+='  X-Robots-Tag: noindex, nofollow\n'
+p.write_text(text)
+p=ROOT/'firebase.json';data=json.loads(p.read_text())
+for header in data['hosting']['headers'][0]['headers']:
+ if header['key']=='Content-Security-Policy':header['value']=csp
+p.write_text(json.dumps(data,indent=2)+'\n')
+print('Security headers generated; preview protection:',preview)
