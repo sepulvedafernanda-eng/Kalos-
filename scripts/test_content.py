@@ -38,4 +38,13 @@ class PublicationTests(unittest.TestCase):
   self.save('cases',[case]);self.run_script('build.py');self.assertNotIn(case['title'],self.page(''))
   case['approved']=True;self.save('cases',[case]);self.run_script('build.py');text=self.page('');self.assertIn(case['title'],text);self.assertNotIn('Indicador no verificado',text)
 
+ def test_google_calendar_url_is_configurable_and_rejects_untrusted_hosts(self):
+  data=json.loads((self.root/'content/settings.json').read_text());data['booking']['appointment_url']='https://calendar.google.com/calendar/appointments/schedules/test-only'
+  self.save('settings',data);self.run_script('build.py');self.assertIn('data-channel="google_calendar"',self.page('contacto'))
+  data['booking']['appointment_url']='https://calendar.google.com.untrusted.invalid/';self.save('settings',data)
+  with self.assertRaises(subprocess.CalledProcessError):self.run_script('build.py')
+ def test_product_availability_requires_confirmation_and_development_is_separate(self):
+  data=json.loads((self.root/'content/products.json').read_text());data[0]['features'].append({'name':'Hidden availability test','status':'disponible','approved':True,'source':'Test','availability_confirmed':False});data[0]['development_features']=[{'name':'Roadmap test only','status':'en_desarrollo','approved':True,'source':'Test'}]
+  self.save('products',data);self.run_script('build.py');text=self.page('tecnologia/seremiok');self.assertNotIn('Hidden availability test',text);self.assertIn('Roadmap test only',text);self.assertIn('En desarrollo',text)
+
 if __name__=='__main__':unittest.main(verbosity=2)

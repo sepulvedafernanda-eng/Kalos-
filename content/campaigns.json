@@ -1,8 +1,239 @@
 [
- {"slug":"asesoria-seremi","title":"Asesoría sanitaria SEREMI para tu proyecto alimentario.","description":"Organiza los antecedentes y brechas sanitarias antes de avanzar con tu establecimiento o emprendimiento.","service":"asuntos-regulatorios","audience":"Establecimientos y emprendimientos alimentarios que necesitan preparar una gestión sanitaria.","includes":["Revisión de antecedentes disponibles","Identificación de brechas documentales","Plan de acciones y acompañamiento según alcance"],"note":"La aprobación de solicitudes corresponde a la autoridad sanitaria.","cta":"Solicitar diagnóstico","type":"diagnostico"},
- {"slug":"bpm-haccp","title":"BPM y HACCP conectados con tu operación.","description":"Define procedimientos, controles y registros que tu equipo pueda aplicar y sostener.","service":"consultoria","audience":"Plantas elaboradoras y servicios de alimentación que necesitan implementar o revisar su sistema de inocuidad.","includes":["Diagnóstico de controles y programas prerrequisito","Plan de implementación de BPM y HACCP","Procedimientos, registros y acompañamiento acordados"],"note":"La propuesta se adapta a los procesos y al nivel de madurez de la organización.","cta":"Cotizar implementación","type":"cotizacion"},
- {"slug":"etiquetado-nutricional","title":"Revisa el etiquetado antes del siguiente paso.","description":"Acompañamiento técnico para organizar antecedentes y revisar la información de tus productos alimenticios.","service":"asuntos-regulatorios","audience":"Empresas y emprendimientos que elaboran o comercializan alimentos envasados.","includes":["Revisión de antecedentes del producto","Observaciones de rotulado y alérgenos dentro del alcance","Plan de información pendiente para completar la revisión"],"note":"El alcance y la información necesaria se definen antes de iniciar el servicio.","cta":"Cotizar revisión de etiquetado","type":"cotizacion"},
- {"slug":"capacitacion-empresarial","title":"Formación que responde al trabajo de tu equipo.","description":"Conversemos sobre tus necesidades y definamos los objetivos de una capacitación empresarial.","service":"formacion","audience":"Organizaciones que necesitan fortalecer conocimientos y prácticas de sus equipos.","includes":["Levantamiento de necesidades","Propuesta de objetivos y contenidos","Definición de modalidad, duración y condiciones"],"note":"Los programas, fechas y condiciones se confirman en una propuesta. No se ofrecen códigos SENCE sin confirmar.","cta":"Consultar capacitación","type":"capacitacion"},
- {"slug":"auditorias-iso","title":"Prepara tu sistema con una evaluación basada en evidencia.","description":"Auditorías internas de sistemas ISO 9001 e ISO 22000 para identificar brechas y orientar acciones.","service":"auditorias","audience":"Organizaciones que necesitan revisar su sistema o prepararse para una evaluación externa.","includes":["Objetivo y criterios de auditoría acordados","Revisión de evidencias y entrevistas","Informe de hallazgos y recomendaciones"],"note":"Este servicio no emite certificación ISO.","cta":"Cotizar auditoría","type":"cotizacion"},
- {"slug":"seremiok","title":"Explora SeremiOK para tu gestión documental e inocuidad.","description":"Revisa en una demostración cómo se organiza la documentación, el cumplimiento y el seguimiento de acciones.","service":"seremiok","audience":"Equipos que buscan evaluar una herramienta digital para apoyar su gestión.","includes":["Presentación de los módulos y su alcance","Revisión de necesidades de la organización","Evaluación de condiciones para una implementación"],"note":"La disponibilidad y las condiciones del producto se confirman con KALOS.","cta":"Solicitar demostración","type":"demo"}
+  {
+    "slug": "asesoria-seremi",
+    "title": "Prepara tu gestión de resolución sanitaria SEREMI.",
+    "description": "Organiza los antecedentes y brechas sanitarias antes de avanzar con tu establecimiento o emprendimiento.",
+    "service": "asuntos-regulatorios",
+    "audience": "Establecimientos y emprendimientos alimentarios que necesitan preparar una gestión sanitaria.",
+    "includes": [
+      "Revisión de antecedentes disponibles",
+      "Identificación de brechas documentales",
+      "Plan de acciones y acompañamiento según alcance"
+    ],
+    "note": "La aprobación de solicitudes corresponde a la autoridad sanitaria.",
+    "cta": "Solicitar diagnóstico",
+    "type": "diagnostico",
+    "problem": "Antecedentes dispersos, observaciones documentales o cambios de producto pueden frenar una gestión sanitaria. Te ayudamos a identificar qué revisar, completar y priorizar.",
+    "benefits": [
+      "Antecedentes organizados para la gestión",
+      "Brechas documentales identificadas",
+      "Mayor claridad de los siguientes pasos"
+    ],
+    "deliverables": [
+      "Listado de antecedentes y brechas identificadas",
+      "Observaciones técnicas sobre la documentación revisada",
+      "Revisión de rotulado dentro del alcance contratado",
+      "Plan de acciones y antecedentes pendientes"
+    ],
+    "faq": [
+      [
+        "¿Garantizan una resolución sanitaria?",
+        "La decisión corresponde a la autoridad sanitaria. El acompañamiento se enfoca en revisar antecedentes y preparar la gestión; no garantiza una aprobación."
+      ],
+      [
+        "¿Qué necesitan para revisar una etiqueta?",
+        "Solicitamos la información del producto, su formulación y los antecedentes disponibles. En la propuesta definimos el alcance de la revisión."
+      ],
+      [
+        "¿Puedo consultar antes de iniciar un emprendimiento?",
+        "Sí. Un diagnóstico inicial permite identificar antecedentes, prioridades y aspectos a revisar antes de preparar el proyecto."
+      ]
+    ]
+  },
+  {
+    "slug": "bpm-haccp",
+    "title": "BPM y HACCP conectados con tu operación.",
+    "description": "Define procedimientos, controles y registros que tu equipo pueda aplicar y sostener.",
+    "service": "consultoria",
+    "audience": "Plantas elaboradoras y servicios de alimentación que necesitan implementar o revisar su sistema de inocuidad.",
+    "includes": [
+      "Diagnóstico de controles y programas prerrequisito",
+      "Plan de implementación de BPM y HACCP",
+      "Procedimientos, registros y acompañamiento acordados"
+    ],
+    "note": "La propuesta se adapta a los procesos y al nivel de madurez de la organización.",
+    "cta": "Cotizar implementación",
+    "type": "cotizacion",
+    "problem": "Cuando la documentación no refleja lo que sucede en terreno, los controles pierden continuidad. Revisamos procesos, riesgos y registros para construir un sistema proporcional a tu empresa.",
+    "benefits": [
+      "Prioridades claras para abordar brechas",
+      "Documentación conectada con la operación",
+      "Responsabilidades y controles definidos"
+    ],
+    "deliverables": [
+      "Informe de brechas y prioridades",
+      "Plan de implementación con responsables",
+      "Procedimientos y formatos acordados en el alcance",
+      "Registro de acompañamiento y seguimiento"
+    ],
+    "faq": [
+      [
+        "¿Necesito implementar un sistema completo?",
+        "El diagnóstico permite definir si conviene una intervención puntual o un proyecto de implementación. El alcance se acuerda antes de comenzar."
+      ],
+      [
+        "¿Pueden acompañar una implementación HACCP existente?",
+        "Podemos revisar el sistema actual, identificar brechas y proponer ajustes según sus procesos y documentación."
+      ],
+      [
+        "¿La asesoría incluye certificación?",
+        "La consultoría prepara y acompaña el sistema. Una eventual certificación se contrata con un organismo certificador independiente."
+      ]
+    ]
+  },
+  {
+    "slug": "etiquetado-nutricional",
+    "title": "Etiquetado nutricional y fichas técnicas para tu producto.",
+    "description": "Acompañamiento técnico para organizar antecedentes y revisar la información de tus productos alimenticios.",
+    "service": "asuntos-regulatorios",
+    "audience": "Empresas y emprendimientos que elaboran o comercializan alimentos envasados.",
+    "includes": [
+      "Revisión de antecedentes del producto",
+      "Observaciones de rotulado y alérgenos dentro del alcance",
+      "Plan de información pendiente para completar la revisión",
+      "Organización y revisión de fichas técnicas dentro del alcance"
+    ],
+    "note": "El alcance y la información necesaria se definen antes de iniciar el servicio.",
+    "cta": "Cotizar revisión de etiquetado",
+    "type": "cotizacion",
+    "problem": "Antecedentes dispersos, observaciones documentales o cambios de producto pueden frenar una gestión sanitaria. Te ayudamos a identificar qué revisar, completar y priorizar.",
+    "benefits": [
+      "Antecedentes organizados para la gestión",
+      "Brechas documentales identificadas",
+      "Mayor claridad de los siguientes pasos"
+    ],
+    "deliverables": [
+      "Listado de antecedentes y brechas identificadas",
+      "Observaciones técnicas sobre la documentación revisada",
+      "Revisión de rotulado dentro del alcance contratado",
+      "Plan de acciones y antecedentes pendientes"
+    ],
+    "faq": [
+      [
+        "¿Garantizan una resolución sanitaria?",
+        "La decisión corresponde a la autoridad sanitaria. El acompañamiento se enfoca en revisar antecedentes y preparar la gestión; no garantiza una aprobación."
+      ],
+      [
+        "¿Qué necesitan para revisar una etiqueta?",
+        "Solicitamos la información del producto, su formulación y los antecedentes disponibles. En la propuesta definimos el alcance de la revisión."
+      ],
+      [
+        "¿Puedo consultar antes de iniciar un emprendimiento?",
+        "Sí. Un diagnóstico inicial permite identificar antecedentes, prioridades y aspectos a revisar antes de preparar el proyecto."
+      ]
+    ]
+  },
+  {
+    "slug": "capacitacion-empresarial",
+    "title": "Formación que responde al trabajo de tu equipo.",
+    "description": "Conversemos sobre tus necesidades y definamos los objetivos de una capacitación empresarial.",
+    "service": "formacion",
+    "audience": "Organizaciones que necesitan fortalecer conocimientos y prácticas de sus equipos.",
+    "includes": [
+      "Levantamiento de necesidades",
+      "Propuesta de objetivos y contenidos",
+      "Definición de modalidad, duración y condiciones"
+    ],
+    "note": "Los programas, fechas y condiciones se confirman en una propuesta. No se ofrecen códigos SENCE sin confirmar.",
+    "cta": "Consultar capacitación",
+    "type": "capacitacion",
+    "problem": "Cuando el equipo interpreta de forma diferente un procedimiento, la capacitación debe partir de las tareas y brechas concretas de la operación.",
+    "benefits": [
+      "Objetivos vinculados al trabajo del equipo",
+      "Contenidos y modalidad acordados previamente",
+      "Aplicación de conocimientos en sus tareas"
+    ],
+    "deliverables": [
+      "Propuesta con objetivos, público y contenidos",
+      "Duración y modalidad acordadas",
+      "Materiales y evaluación cuando se incluyan en la propuesta"
+    ],
+    "faq": [
+      [
+        "¿Hay cursos con fechas confirmadas?",
+        "No se publican fechas ni condiciones sin confirmar. La propuesta define el programa antes de contratar."
+      ],
+      [
+        "¿Puede incluir SENCE?",
+        "Debe evaluarse para el programa específico. No se atribuyen códigos ni elegibilidad sin respaldo."
+      ]
+    ]
+  },
+  {
+    "slug": "auditorias-iso",
+    "title": "Auditorías y sistemas ISO con una hoja de ruta clara.",
+    "description": "Auditorías internas de sistemas ISO 9001 e ISO 22000 para identificar brechas y orientar acciones.",
+    "service": "auditorias",
+    "audience": "Organizaciones que necesitan revisar su sistema o prepararse para una evaluación externa.",
+    "includes": [
+      "Objetivo y criterios de auditoría acordados",
+      "Revisión de evidencias y entrevistas",
+      "Informe de hallazgos y recomendaciones"
+    ],
+    "note": "Este servicio no emite certificación ISO.",
+    "cta": "Cotizar auditoría",
+    "type": "cotizacion",
+    "problem": "Una auditoría próxima, hallazgos recurrentes o diferencias entre el procedimiento y la práctica requieren una revisión independiente. Contrastamos evidencias con los criterios acordados.",
+    "benefits": [
+      "Visibilidad de brechas antes de una evaluación externa",
+      "Hallazgos sustentados en evidencia",
+      "Mejor enfoque de las acciones correctivas"
+    ],
+    "deliverables": [
+      "Plan de auditoría y criterios de evaluación",
+      "Informe de hallazgos y evidencias",
+      "Recomendaciones y prioridades de trabajo",
+      "Revisión de cierre cuando forme parte del alcance"
+    ],
+    "faq": [
+      [
+        "¿Qué diferencia hay entre auditoría interna y de segunda parte?",
+        "La interna evalúa el sistema de la propia organización. La de segunda parte permite revisar a un proveedor u otra parte de la cadena según criterios definidos."
+      ],
+      [
+        "¿Cuánto dura una auditoría?",
+        "Depende del número de procesos, instalaciones, turnos y criterios. La duración y modalidad se cotizan con el alcance."
+      ],
+      [
+        "¿Emiten certificados ISO?",
+        "No se ofrece certificación ISO mediante este servicio. La auditoría de consultoría sirve para evaluar y mejorar el sistema."
+      ]
+    ]
+  },
+  {
+    "slug": "seremiok",
+    "title": "Explora SeremiOK para tu gestión documental e inocuidad.",
+    "description": "Revisa en una demostración cómo se organiza la documentación, el cumplimiento y el seguimiento de acciones.",
+    "service": "seremiok",
+    "audience": "Equipos que buscan evaluar una herramienta digital para apoyar su gestión.",
+    "includes": [
+      "Presentación de los módulos y su alcance",
+      "Revisión de necesidades de la organización",
+      "Evaluación de condiciones para una implementación"
+    ],
+    "note": "La disponibilidad y las condiciones del producto se confirman con KALOS.",
+    "cta": "Solicitar demostración",
+    "type": "demo",
+    "problem": "Los antecedentes y acciones repartidos en archivos o listas aisladas dificultan revisar el estado de la gestión documental e inocuidad.",
+    "benefits": [
+      "Revisar una solución orientada a documentación e inocuidad",
+      "Identificar módulos que respondan a tu necesidad",
+      "Evaluar una implementación antes de contratar"
+    ],
+    "deliverables": [
+      "Presentación del alcance disponible para revisar",
+      "Identificación de necesidades y módulos relevantes",
+      "Propuesta de siguientes pasos, si el proyecto resulta adecuado"
+    ],
+    "faq": [
+      [
+        "¿Puedo acceder inmediatamente a la aplicación?",
+        "El acceso y las condiciones se confirman con KALOS. Solicita una demostración para revisar el alcance."
+      ],
+      [
+        "¿La plataforma garantiza el cumplimiento sanitario?",
+        "Una herramienta apoya la gestión. El cumplimiento requiere controles, evidencias y decisiones de la organización."
+      ]
+    ]
+  }
 ]

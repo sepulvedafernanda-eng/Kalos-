@@ -1,0 +1,69 @@
+/* Pure business rules, shared by browser code and dependency-free Node tests. */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.KalosCore = api;
+})(typeof window === 'object' ? window : globalThis, function () {
+  'use strict';
+  const events = new Set(['whatsapp_click','form_start','generate_lead','booking_click','demo_request','cta_click','service_interest']);
+  function validateLead(data, services) {
+    const errors = {};
+    if (!String(data.nombre || '').trim()) errors.nombre = 'Escribe tu nombre.';
+    if (!String(data.empresa || '').trim()) errors.empresa = 'Escribe el nombre de tu empresa.';
+    const email = String(data.email || '').trim();
+    const phone = String(data.telefono || '').trim();
+    if (!email && !phone) errors.email = errors.telefono = 'Indica al menos un correo electrónico o un teléfono.';
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.email = 'Revisa el formato del correo electrónico.';
+    if (phone && (!/^[+()\d\s.-]+$/.test(phone) || phone.replace(/\D/g,'').length < 7 || phone.replace(/\D/g,'').length > 15)) errors.telefono = 'Revisa el teléfono: incluye entre 7 y 15 dígitos y el código de país.';
+    if (!services.includes(data.servicio)) errors.servicio = 'Selecciona un servicio de interés.';
+    if (!data.consentimiento) errors.consentimiento = 'Necesitamos tu autorización para gestionar esta solicitud.';
+    return errors;
+  }
+  function cleanCampaign(params) {
+    const clean = {};
+    for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']) {
+      const value = String(params.get(key) || '').trim().slice(0,120);
+      if (value && !/[@<>]|https?:|[\u0000-\u001f]/i.test(value)) clean[key] = value;
+    }
+    return clean;
+  }
+  function createEvents({ dispatch, services, seen = new Set(), remember = () => {} }) {
+    return function emit(name, data = {}, onceKey = '') {
+      // booking_confirmed is deliberately not emitted by the browser. It needs a verified server adapter.
+      if (!events.has(name)) return false;
+      const key = onceKey ? `${name}:${onceKey}` : '';
+      if (key && seen.has(key)) return false;
+      if (key) { seen.add(key); remember(key); }
+      const safe = { event: name };
+      if (services.includes(data.service)) safe.service = data.service;
+      if (['cotizacion','diagnostico','reunion','capacitacion','demo'].includes(data.type)) safe.type = data.type;
+      if (['whatsapp','web_form','google_calendar'].includes(data.channel)) safe.channel = data.channel;
+      // No arbitrary string, ID, URL, UTM, contact detail or form value is forwarded.
+      dispatch(safe);
+      return true;
+    };
+  }
+  function completeSubmission({ emit, id, type, service, isTest }) {
+    if (isTest) return false;
+    const accepted = emit('generate_lead', { service, type, channel:'web_form' }, id);
+    if (type === 'demo') emit('demo_request', {service, type, channel:'web_form'}, id);
+    return accepted;
+  }
+  function canSend(provider, settings, consent) {
+    if (!settings.enabled) return false;
+    if (provider === 'ga4') return settings.analytics_owner === 'ga4' && settings.ga4.enabled && /^G-[A-Z0-9]+$/.test(settings.ga4.measurement_id || '') && consent.analytics === true;
+    if (provider === 'gtm') return settings.analytics_owner === 'gtm' && settings.gtm.enabled && /^GTM-[A-Z0-9]+$/.test(settings.gtm.container_id || '') && consent.analytics === true;
+    if (provider === 'meta') return settings.meta.enabled && /^\d+$/.test(settings.meta.pixel_id || '') && consent.advertising === true;
+    return false;
+  }
+  function createSubmissionGate() {
+    let state = 'idle';
+    return Object.freeze({
+      start() { if (state !== 'idle') return false; state = 'pending'; return true; },
+      fail() { if (state === 'pending') state = 'idle'; },
+      succeed() { state = 'complete'; },
+      state() { return state; }
+    });
+  }
+  return Object.freeze({validateLead, cleanCampaign, createEvents, completeSubmission, canSend, createSubmissionGate});
+});

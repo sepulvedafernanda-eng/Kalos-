@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kalos-consultora.netlify.app/schemas/lead-v1",
+  "title": "KALOS CRM lead — future server integration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "lead_id",
+    "received_at",
+    "person_name",
+    "company",
+    "contact",
+    "requested_service",
+    "request_type",
+    "source",
+    "campaign",
+    "commercial_status",
+    "next_follow_up_at",
+    "is_test",
+    "consent",
+    "notes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "lead_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "received_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "person_name": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "email",
+        "phone"
+      ],
+      "properties": {
+        "email": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "anyOf": [
+        {
+          "properties": {
+            "email": {
+              "type": "string",
+              "minLength": 3
+            }
+          }
+        },
+        {
+          "properties": {
+            "phone": {
+              "type": "string",
+              "minLength": 7
+            }
+          }
+        }
+      ]
+    },
+    "requested_service": {
+      "type": "string"
+    },
+    "request_type": {
+      "enum": [
+        "cotizacion",
+        "diagnostico",
+        "reunion",
+        "capacitacion",
+        "demo"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "channel",
+        "submission_id",
+        "landing_path"
+      ],
+      "properties": {
+        "channel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "submission_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "landing_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "campaign": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "utm_source",
+        "utm_medium",
+        "utm_campaign",
+        "utm_content",
+        "utm_term",
+        "page",
+        "configured_id"
+      ],
+      "properties": {
+        "utm_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "utm_medium": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "utm_campaign": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "utm_content": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "utm_term": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "configured_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "commercial_status": {
+      "enum": [
+        "nuevo",
+        "contactado",
+        "diagnostico",
+        "propuesta",
+        "ganado",
+        "perdido",
+        "prueba"
+      ]
+    },
+    "next_follow_up_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "is_test": {
+      "type": "boolean"
+    },
+    "consent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "data_processing",
+        "version"
+      ],
+      "properties": {
+        "data_processing": {
+          "const": true
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "notes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "industry",
+        "message"
+      ],
+      "properties": {
+        "role": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "industry": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "message": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

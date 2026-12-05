@@ -16,6 +16,11 @@ jobs:
       - run: python3 scripts/security.py --preview
       - run: python3 scripts/verify.py
       - run: python3 scripts/test_content.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/marketing.test.cjs
+      - run: python3 scripts/test_conversion.py
   lighthouse:
     runs-on: ubuntu-latest
     steps:
@@ -44,6 +49,8 @@ jobs:
           python3 scripts/audit_summary.py audit/contact.report.json
           npx --yes lighthouse@12.6.0 http://localhost:8080/formacion/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=accessibility,best-practices,seo --output=json --output=html --output-path=audit/training --quiet
           python3 scripts/audit_summary.py audit/training.report.json
+          npx --yes lighthouse@12.6.0 http://localhost:8080/soluciones/asesoria-seremi/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices --output=json --output=html --output-path=audit/campaign --quiet
+          python3 scripts/audit_summary.py audit/campaign.report.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
