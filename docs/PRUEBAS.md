@@ -21,6 +21,10 @@ Fecha de revisión: 4 de diciembre de 2026 (Chile).
 
 No se ejecutó Lighthouse ni axe: no se reportan puntajes inventados ni certificación WCAG 2.2 AA. Falta auditoría automática y revisión completa de accesibilidad con teclado y lector de pantalla. La revisión responsive no sustituye pruebas en dispositivos físicos y otros navegadores.
 
-No se enviaron solicitudes al sitio de producción. Falta prueba integral en Netlify Preview con Forms habilitado: recepción, notificación, ruta de confirmación y manejo de errores del proveedor. Falta comprobar cabeceras HTTP del despliegue y su CSP efectiva, Core Web Vitals y Lighthouse sobre HTTPS. Se prepararon hooks de conversión sin activar proveedores; no hay reserva de calendario confirmada.
+No se enviaron solicitudes al sitio de producción. Falta prueba integral en Netlify Preview con Forms habilitado: recepción, notificación, ruta de confirmación y manejo de errores del proveedor. Se comprobaron cabeceras HTTP del preview: CSP, HSTS, protección de marcos, MIME y noindex presentes. Falta medir Core Web Vitals y Lighthouse sobre HTTPS. Se prepararon hooks de conversión sin activar proveedores; no hay reserva de calendario confirmada.
 
 Los enlaces externos conservan contactos del código base; no se enviaron mensajes por WhatsApp ni correo. El borrador de privacidad y las credenciales comerciales requieren revisión del titular antes de publicar.
+
+## Deploy Preview
+
+GitHub Actions completó correctamente el workflow Static website checks. Netlify reportó despliegue exitoso: https://deploy-preview-1--kalos-consultora.netlify.app/. Se verificaron HTTP 200 en inicio, contacto, consultoría, tecnología, gracias, sitemap, JavaScript e imagen WebP. Los marcadores data-netlify siguen presentes en el HTML recibido; no se pudo confirmar el procesamiento del formulario por Netlify. Hay que habilitar y comprobar Forms desde la cuenta de Netlify. No se verificó recepción ni notificación con un envío real. La rama main permanece en el commit base.
