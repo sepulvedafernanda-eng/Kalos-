@@ -40,6 +40,10 @@ jobs:
           done
           npx --yes lighthouse@12.6.0 http://localhost:8080/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --output=json --output=html --output-path=audit/home --quiet
           python3 scripts/audit_summary.py audit/home.report.json
+          npx --yes lighthouse@12.6.0 http://localhost:8080/contacto/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=accessibility,best-practices,seo --output=json --output=html --output-path=audit/contact --quiet
+          python3 scripts/audit_summary.py audit/contact.report.json
+          npx --yes lighthouse@12.6.0 http://localhost:8080/formacion/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=accessibility,best-practices,seo --output=json --output=html --output-path=audit/training --quiet
+          python3 scripts/audit_summary.py audit/training.report.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -1,3 +1,5 @@
+> Registro histórico de la primera iteración. Para el estado actual, consultar `docs/ITERACION-2.md` y `docs/PRUEBAS-ITERACION-2.md`.
+
 # Resultados técnicos — primera versión
 
 Fecha de revisión: 4 de diciembre de 2026 (Chile).

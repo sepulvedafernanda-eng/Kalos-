@@ -22,6 +22,10 @@ for page in pages:
   if tag=='img' and 'alt' not in attrs:errors.append(f'{page}: image missing alt')
   if tag in ['input','textarea','select'] and attrs.get('type') not in ['hidden'] and attrs.get('name')!='bot-field':
    if f'<label' not in text:errors.append(f'{page}: unlabeled form')
+  if tag=='img' and attrs.get('srcset'):
+   for candidate in attrs['srcset'].split(','):
+    asset=candidate.strip().split()[0]
+    if not (SITE/asset.lstrip('/')).exists():errors.append(f'{page}: missing responsive image {asset}')
   target=attrs.get('href') if tag in ['a','link'] else attrs.get('src') if tag in ['script','img'] else None
   if not target:continue
   url=urlsplit(target)

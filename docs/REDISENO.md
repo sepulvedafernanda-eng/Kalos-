@@ -1,3 +1,5 @@
+> Registro histórico de la primera iteración. Para el estado actual, consultar `docs/ITERACION-2.md` y `docs/PRUEBAS-ITERACION-2.md`.
+
 # KALOS v2 — Diagnóstico, arquitectura y operación
 
 Fecha: 4 de diciembre de 2026. Base: commit `3604934`. Rama: `redesign/kalos-v2`.

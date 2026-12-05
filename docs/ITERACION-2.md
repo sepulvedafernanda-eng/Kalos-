@@ -5,7 +5,7 @@ Continuación de la rama `redesign/kalos-v2`, PR #1. Se mantienen HTML/CSS/JavaS
 ## Cambios
 
 - Símbolo y logo completo entregados por la titular, optimizados y recortados únicamente en sus márgenes blancos. Se mantienen formas y proporciones. El logo completo está en Nosotros y el símbolo en la cabecera.
-- Se reemplazó la fotografía gastronómica por inspección industrial y se incorporaron laboratorio y trabajo colaborativo. Fotografías de contexto, no se presentan como equipo o instalaciones propias. Registro de procedencia/licencia en `content/media.json`. Imagen principal: TECNIC Bioprocess Solutions, https://unsplash.com/photos/a-man-inspects-equipment-in-a-modern-factory--Wt8AyCr9i4, licencia https://unsplash.com/license. Las fotografías se alojan localmente en WebP. No se integraron imágenes generadas por IA.
+- Se reemplazó la fotografía gastronómica por inspección industrial y se incorporaron laboratorio y trabajo colaborativo. Fotografías de contexto, no se presentan como equipo o instalaciones propias. Registro de procedencia/licencia en `content/media.json`. Se generaron variantes responsivas de 480, 800 y 1200 píxeles para servir imágenes acordes al dispositivo. Imagen principal: TECNIC Bioprocess Solutions, https://unsplash.com/photos/a-man-inspects-equipment-in-a-modern-factory--Wt8AyCr9i4, licencia https://unsplash.com/license. Las fotografías se alojan localmente en WebP. No se integraron imágenes generadas por IA.
 - Navegación principal: Consultoría (desplegable), Formación empresarial, Tecnología, Nosotros y Recursos. Se conservan páginas SEO independientes de consultoría, auditorías, capacitación y asuntos regulatorios.
 - Servicios con contexto específico, problemas, destinatarios, alcance, entregables, metodología, beneficios y FAQ. No se promete certificación ni aprobación sanitaria.
 - Formación empresarial con categorías y catálogo centralizado, filtro accesible y consulta contextual. Sin cursos publicados porque todavía no hay programas confirmados. La capacitación alimentaria conserva su página independiente.
@@ -17,7 +17,7 @@ Continuación de la rama `redesign/kalos-v2`, PR #1. Se mantienen HTML/CSS/JavaS
 - CTA con propósito y servicio preseleccionados; mensajes WhatsApp diferenciados por contexto. Las reuniones se solicitan, no se simula una reserva confirmada.
 - Seis landings en `/soluciones/`: asesoría SEREMI, BPM/HACCP, etiquetado nutricional, capacitación empresarial, auditorías ISO y SeremiOK. Plantilla común y contenido diferenciado desde `content/campaigns.json`. Noindex deliberado para estas landings incluso en producción; las páginas SEO principales son indexables en el build normal.
 - UTM: source, medium, campaign, content y term; ruta de entrada sin query. Se conserva únicamente la sesión de la pestaña y se adjunta al formulario. Se rechazan valores que parezcan emails/URLs y caracteres de control. No se inicia Google, Meta, GTM ni un CRM. La información se elimina de la sesión después de una recepción exitosa.
-- Detección de Forms habilitada en Netlify para el proyecto existente. No se cambió la rama de producción ni se inició una compra. Falta documentar la prueba de recepción después del nuevo Deploy Preview.
+- Detección de Forms habilitada en Netlify para el proyecto existente. No se cambió la rama de producción ni se inició una compra. Se verificó la recepción real de una solicitud técnica en Netlify y la ruta de confirmación; ver `docs/PRUEBAS-ITERACION-2.md`.
 
 ## Fuentes de producto
 

@@ -6,11 +6,12 @@ Sitio estático sin dependencias frontend. Publicación Netlify: `site`.
 python3 scripts/build.py
 python3 scripts/security.py
 python3 scripts/verify.py
+python3 scripts/test_content.py
 python3 -m http.server 8080 --directory site
 ```
 
 Abrir http://localhost:8080/. El formulario local no envía datos; requiere Netlify Forms habilitado.
 
-Ver `docs/REDISENO.md` para diagnóstico, arquitectura, diseño, edición de contenidos e integraciones pendientes. Ver `docs/PRUEBAS.md` para resultados y límites de verificación.
+Estado actual: segunda iteración. Ver `docs/ITERACION-2.md` para cambios, administración de contenidos e integraciones pendientes, y `docs/PRUEBAS-ITERACION-2.md` para pruebas. `docs/REDISENO.md` y `docs/PRUEBAS.md` conservan el diagnóstico y los resultados históricos de la primera versión.
 
 Rama de revisión: `redesign/kalos-v2`. No fusionar ni publicar en producción hasta aprobación.
