@@ -1,0 +1,83 @@
+{
+  "auditoria-industrial": {
+    "src": "/images/auditoria-industrial.webp",
+    "alt": "Profesional inspeccionando equipos industriales con una lista de comprobación",
+    "width": 1500,
+    "height": 1000,
+    "source": "https://unsplash.com/photos/a-man-inspects-equipment-in-a-modern-factory--Wt8AyCr9i4",
+    "author": "TECNIC Bioprocess Solutions",
+    "license": "https://unsplash.com/license",
+    "srcset": [
+      {
+        "src": "/images/auditoria-industrial-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/auditoria-industrial-800.webp",
+        "width": 800
+      },
+      {
+        "src": "/images/auditoria-industrial-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/auditoria-industrial.webp",
+        "width": 1500
+      }
+    ]
+  },
+  "laboratorio": {
+    "src": "/images/laboratorio.webp",
+    "alt": "Material de laboratorio para análisis y control de calidad",
+    "width": 1500,
+    "height": 1000,
+    "source": "https://unsplash.com/photos/gKUC4TMhOiY",
+    "author": "Ousa Chea",
+    "license": "https://unsplash.com/license",
+    "srcset": [
+      {
+        "src": "/images/laboratorio-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/laboratorio-800.webp",
+        "width": 800
+      },
+      {
+        "src": "/images/laboratorio-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/laboratorio.webp",
+        "width": 1500
+      }
+    ]
+  },
+  "formacion": {
+    "src": "/images/formacion.webp",
+    "alt": "Equipo de trabajo reunido en una sesión colaborativa con computadores",
+    "width": 1500,
+    "height": 1001,
+    "source": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+    "author": "Annie Spratt",
+    "license": "https://unsplash.com/license",
+    "srcset": [
+      {
+        "src": "/images/formacion-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/formacion-800.webp",
+        "width": 800
+      },
+      {
+        "src": "/images/formacion-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/formacion.webp",
+        "width": 1500
+      }
+    ]
+  }
+}

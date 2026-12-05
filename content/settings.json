@@ -1,0 +1,12 @@
+{
+  "booking": {"appointment_url": null, "proposed_duration_minutes": 20},
+  "marketing": {
+    "enabled": false,
+    "analytics_owner": "none",
+    "ga4": {"enabled": false, "measurement_id": null},
+    "gtm": {"enabled": false, "container_id": null},
+    "meta": {"enabled": false, "pixel_id": null},
+    "campaign_ids": {}
+  },
+  "privacy": {"consent_version": "2026-12-v3", "optional_measurement_default": false}
+}
