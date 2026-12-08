@@ -25,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -43,6 +45,11 @@ jobs:
             if curl --fail --silent http://localhost:8080/ > /dev/null; then break; fi
             sleep 1
           done
+          cp site/styles.css /tmp/kalos-current.css
+          git show 1ff6edcf0effa0723631ebeab898a1b3b46c1d49:site/styles.css > site/styles.css
+          npx --yes lighthouse@12.6.0 http://localhost:8080/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --output=json --output=html --output-path=audit/baseline --quiet
+          cp /tmp/kalos-current.css site/styles.css
+          python3 -c 'import json; d=json.load(open("audit/baseline.report.json")); print("Baseline scores:",{k:round(v["score"]*100) for k,v in d["categories"].items()})'
           npx --yes lighthouse@12.6.0 http://localhost:8080/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --output=json --output=html --output-path=audit/home --quiet
           python3 scripts/audit_summary.py audit/home.report.json
           npx --yes lighthouse@12.6.0 http://localhost:8080/contacto/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=accessibility,best-practices,seo --output=json --output=html --output-path=audit/contact --quiet
