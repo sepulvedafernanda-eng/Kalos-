@@ -19,3 +19,25 @@
 @media(max-width:700px){.contact-choices,.contact-form-layout,.campaign-hero{grid-template-columns:1fr;gap:28px}.contact-choices{padding-top:18px;gap:5px}.contact-choices h2{font-size:1.6rem}.contact-choices article{padding:20px 0 25px}.contact-form-layout form{padding:22px}.contact-form-layout form h2{font-size:1.5rem}.campaign-hero{padding:20px 0 35px}.campaign-credentials .wrap{display:block}.campaign-credentials p{margin:15px 0}.campaign-credentials a{white-space:normal}.campaign-form-band{padding:40px 0}.campaign-promise{padding:22px}th,td{padding:14px 10px;font-size:.85rem}.foot-bottom .text-button{margin-top:10px}.form-grid noscript{grid-column:1/-1}}
 /* Keep footer preferences outside the floating contact control's footprint. */
 .foot-bottom{justify-content:flex-start;gap:30px}
+
+/* Editorial identity: system serif headings, restrained gold rules, neutral surfaces.
+   Presentation only: no template, content, tracking or form behavior changes. */
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.025em;line-height:1.2}
+.hero-v2 h1{line-height:1.13;letter-spacing:-.035em}
+.hero h1 em{color:#52667b}
+.hero-v2,.industries,.notice,.product-detail,.campaign-promise,.campaign-form-band,.catalog-empty{background:#f5f6f7}
+.editorial-band,.campaign-credentials,.product-identity,.cta-band{background:#eef0f2}
+.business-lines article{border-top:1px solid #b39968}
+.product-detail{border-top-color:#b39968}
+.technology .products{border-left:1px solid #b39968;padding-left:30px}
+.contact-choices article{border-top-width:1px}
+.contact-form-layout form{border:0;border-top:2px solid #b39968;padding:30px 0 0}
+.contact-form-layout input:not([type=checkbox]):not([type=hidden]),.contact-form-layout select,.contact-form-layout textarea{border:0;border-bottom:1px solid #7f8d9b;border-radius:0;background-color:transparent;padding-left:2px}
+.contact-form-layout [aria-invalid=true]{border-bottom-color:#9d2533!important}
+.contact-form-layout input:focus-visible,.contact-form-layout select:focus-visible,.contact-form-layout textarea:focus-visible{outline-offset:3px}
+footer{background:#f1f3f5;color:#0b1f3a;border-top:1px solid #dce1e5}
+footer .brand.light{color:#0b1f3a}
+.footer-grid p,.footer-grid a:not(.brand),.foot-bottom{color:#4c5b6b}
+.footer-grid h2{font-family:Inter,Arial,sans-serif;font-weight:600}
+.foot-bottom{border-top-color:#cbd3dc}
+@media(max-width:700px){.contact-form-layout form{padding:24px 0 0}.technology .products{padding-left:20px}}
