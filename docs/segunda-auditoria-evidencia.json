@@ -1,0 +1,87 @@
+{
+  "commit": "19f4e8e549897cbde1c6d2a2bcc6f918420abc58",
+  "workflow": "https://github.com/sepulvedafernanda-eng/Kalos-/actions/runs/48375674737",
+  "automated_tests": 53,
+  "javascript_receipt": "verified",
+  "native_receipts": "spam; normalization verified in Netlify Email field",
+  "turnstile_active": false,
+  "browser_nojs_visual_check": "pending manual; native HTTP receipt and source semantics checked",
+  "native_nojs": {
+    "kind": "native_no_js",
+    "status": 200,
+    "location": null,
+    "guard": "validated",
+    "submitted_data_reflected": false,
+    "response_bytes": 5985,
+    "receipt_verified": true,
+    "classification": "spam"
+  },
+  "native_normalized": {
+    "kind": "native_normalized",
+    "status": 200,
+    "guard": "validated",
+    "submitted_text_reflected": false,
+    "receipt_verified": true,
+    "classification": "spam"
+  },
+  "invalid_posts": [
+    {
+      "route": "/",
+      "status": 422,
+      "message": "{\"ok\":false,\"message\":\"Revisa los campos obligatorios, sus formatos y el consentimiento antes de reintentar.\"}"
+    },
+    {
+      "route": "/contacto/",
+      "status": 422,
+      "message": "{\"ok\":false,\"message\":\"Revisa los campos obligatorios, sus formatos y el consentimiento antes de reintentar.\"}"
+    },
+    {
+      "route": "/gracias/",
+      "status": 422,
+      "message": "{\"ok\":false,\"message\":\"Revisa los campos obligatorios, sus formatos y el consentimiento antes de reintentar.\"}"
+    },
+    {
+      "route": "/soluciones/asesoria-seremi/",
+      "status": 422,
+      "message": "{\"ok\":false,\"message\":\"Revisa los campos obligatorios, sus formatos y el consentimiento antes de reintentar.\"}"
+    }
+  ],
+  "code_review": {
+    "runtime_findings": [],
+    "external_resources_in_current_html": [],
+    "historical_blobs_scanned": 275,
+    "secret_pattern_findings": [],
+    "env_files": [],
+    "package_manifests": []
+  },
+  "domain": {
+    "url": "https://kalos.cl/",
+    "ready": false,
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  "environments": {
+    "preview": {
+      "status": 200,
+      "robots_headers": [
+        "noindex, nofollow",
+        "noindex"
+      ],
+      "robots_meta": [
+        "<meta name=\"robots\" data-indexable=\"true\" content=\"noindex,nofollow\">"
+      ],
+      "canonical": [
+        "https://kalos-consultora.netlify.app/"
+      ],
+      "csp": "default-src 'self'; frame-src 'none'; worker-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; script-src 'self' 'sha256-+g64jn9pGyBpMiikgbVtIned/JPvAwjWfjfbbp63sqU=' 'sha256-6SyUyBU1qQztaeBJmtv5H/s9ehNQZMFLkXmsmNiOisM=' 'sha256-6b88lK5ti7kmTBFee5TZDD2guWtfsFhg1j1ZAF1jQRE=' 'sha256-8qrpkH1+JZrfaz/wk1a+XxbCUJObbdko9UsbKYVrV/s=' 'sha256-9I0VKfTISLwQsTl7Potc6JvXt11CGCCwXsJkN4hZjbE=' 'sha256-GDIwTmHag2mg1Tq3DTNf0yqtVz0DHux1e0MJCvKrYQ8=' 'sha256-JQWv3UzfXo/ne7j48OT1ekJl21wUkfXtwSKy1NciCJE=' 'sha256-M8I46RkV0Q7IQ6fWGfiHMockoMeGI4u70+mQAtzSME0=' 'sha256-MoNJU8IQXDuNI87eILoXnoBi0A4BA1W5bL5pLfP40T0=' 'sha256-Q82isOvJ4NAIxMp5QG8jXuf1SAzsTPNI5nA44PLTA2U=' 'sha256-Y+wqpxwH0oc3yTHcnq2Hfhu54RNyLtpK8YVhoICrBkQ=' 'sha256-YflJq6El9t0loj8gUgJncxmTUW3RflndIpyFV3qFlwk=' 'sha256-bjDwAzUQNTb9WhszxNUC/zTmuw2P6RA9D0XicXMTwTE=' 'sha256-hUC3BmkstU0/9og/Q7ZZScF38eEwpUuFoW2yRiwTnT4=' 'sha256-i6xQzYSAmWgQ+XViKs25i+vGudneHaW0Mkq18BLd+60=' 'sha256-iwsrCly9nfKqe17euB4NHAf6/jcpkefRqEnUjA0D4UI=' 'sha256-kV/SjeYCIHnPa2QkgrvEh159EKSRnKCyouiXnlSDCgA=' 'sha256-mNFkHibh6ElXch9P/z8HJCWa3DJtbCpF57mx4ZpC9t0=' 'sha256-rzkF7MwKvZP6CwaCtPpjD2NxIhEZhXETmrsYb6h6O3Q=' 'sha256-vW7V1kXTk6n9XnzrMD5jcRgK9CYL0l/G4AP9tDpN+c0=' 'sha256-xB+inyp0bXgNhYTz+6JgmqLWveSgT+U3bLCDBs1nru4='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    },
+    "production": {
+      "status": 200,
+      "robots_headers": null,
+      "robots_meta": [
+        "<meta name=\"robots\" content=\"index,follow,max-image-preview:large\">"
+      ],
+      "canonical": [],
+      "csp": "default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+    }
+  }
+}
