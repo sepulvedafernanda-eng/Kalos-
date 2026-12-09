@@ -1,0 +1,54 @@
+{
+  "baseline": {
+    "url": "http://localhost:8080/",
+    "scores": {
+      "performance": 90,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  },
+  "home": {
+    "url": "http://localhost:8080/",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  },
+  "contact": {
+    "url": "http://localhost:8080/contacto/",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  },
+  "training": {
+    "url": "http://localhost:8080/formacion/",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  },
+  "campaign": {
+    "url": "http://localhost:8080/soluciones/asesoria-seremi/",
+    "scores": {
+      "performance": 97,
+      "accessibility": 100,
+      "best-practices": 100
+    }
+  },
+  "source": {
+    "commit": "b6193aba17beb643509a6bff7e1f6735d9025485",
+    "workflow": "https://github.com/sepulvedafernanda-eng/Kalos-/actions/runs/48122289570",
+    "environment": "Servidor est\u00e1tico local de GitHub Actions; no medici\u00f3n de la red Netlify",
+    "initial_home_performance": [
+      88,
+      89
+    ],
+    "note": "Resultados de laboratorio variables; no se atribuye una mejora de velocidad al cambio visual."
+  }
+}

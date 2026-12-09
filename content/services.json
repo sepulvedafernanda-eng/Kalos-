@@ -1,0 +1,41 @@
+{
+  "consultoria": {
+    "name": "Consultoría", "title": "Del requisito al proceso que tu equipo puede sostener.",
+    "description": "Consultoría en calidad e inocuidad alimentaria en Chile. Implementación de BPM, HACCP y sistemas de gestión ISO 9001 e ISO 22000.",
+    "intro": "Convertimos brechas de inocuidad y calidad en procedimientos, controles y responsabilidades aplicables a tu operación.",
+    "problem": "Cuando la documentación no refleja lo que sucede en terreno, los controles pierden continuidad. Revisamos procesos, riesgos y registros para construir un sistema proporcional a tu empresa.",
+    "audience": "Plantas elaboradoras, servicios de alimentación, distribuidores y empresas que necesitan ordenar su gestión, formalizar procesos o preparar su crecimiento.",
+    "includes": ["Diagnóstico de procesos y controles existentes", "Diseño e implementación de BPM, POE y POES", "Desarrollo de HACCP y programas prerrequisito", "Apoyo en sistemas ISO 9001 e ISO 22000", "Trazabilidad, proveedores y gestión de no conformidades", "Estandarización de tareas y capacitación en el puesto"],
+    "deliverables": ["Informe de brechas y prioridades", "Plan de implementación con responsables", "Procedimientos y formatos acordados en el alcance", "Registro de acompañamiento y seguimiento"],
+    "steps": [["Levantar", "Revisamos el proceso y la documentación junto al equipo."], ["Diseñar", "Acordamos controles, responsabilidades y una hoja de ruta."], ["Implementar", "Acompañamos la puesta en práctica y el uso de registros."], ["Verificar", "Revisamos evidencias y ajustes para la mejora continua."]],
+    "benefits": ["Prioridades claras para abordar brechas", "Documentación conectada con la operación", "Responsabilidades y controles definidos"],
+    "faq": [["¿Necesito implementar un sistema completo?", "El diagnóstico permite definir si conviene una intervención puntual o un proyecto de implementación. El alcance se acuerda antes de comenzar."], ["¿Pueden acompañar una implementación HACCP existente?", "Podemos revisar el sistema actual, identificar brechas y proponer ajustes según sus procesos y documentación."], ["¿La asesoría incluye certificación?", "La consultoría prepara y acompaña el sistema. Una eventual certificación se contrata con un organismo certificador independiente."]],
+    "image": "auditoria-industrial", "image_alt": "Profesional revisando equipos industriales con una lista de comprobación"
+  },
+  "auditorias": {
+    "name": "Auditorías", "title": "Evidencia para saber dónde actuar primero.",
+    "description": "Auditorías internas y de segunda parte en BPM, HACCP, ISO 9001 e ISO 22000. Diagnóstico y seguimiento de brechas en Chile.",
+    "intro": "Evaluamos el sistema y su aplicación para que los hallazgos se conviertan en decisiones y acciones de mejora.",
+    "problem": "Una auditoría próxima, hallazgos recurrentes o diferencias entre el procedimiento y la práctica requieren una revisión independiente. Contrastamos evidencias con los criterios acordados.",
+    "audience": "Organizaciones que preparan auditorías, equipos que necesitan evaluar su sistema de gestión y empresas que buscan revisar proveedores o instalaciones.",
+    "includes": ["Auditorías internas de sistemas ISO 9001 e ISO 22000", "Auditorías de segunda parte a proveedores", "Evaluación de BPM, HACCP y controles operacionales", "Entrevistas y revisión de documentación y registros", "Clasificación de hallazgos según criterios acordados", "Revisión de planes de acción y su seguimiento"],
+    "deliverables": ["Plan de auditoría y criterios de evaluación", "Informe de hallazgos y evidencias", "Recomendaciones y prioridades de trabajo", "Revisión de cierre cuando forme parte del alcance"],
+    "steps": [["Acordar criterios", "Definimos objetivo, alcance, procesos y documentación de referencia."], ["Reunir evidencia", "Contrastamos registros, entrevistas y observaciones de la operación."], ["Informar", "Presentamos los hallazgos y aclaramos sus fundamentos."], ["Dar seguimiento", "Revisamos las acciones acordadas si el proyecto lo contempla."]],
+    "benefits": ["Visibilidad de brechas antes de una evaluación externa", "Hallazgos sustentados en evidencia", "Mejor enfoque de las acciones correctivas"],
+    "faq": [["¿Qué diferencia hay entre auditoría interna y de segunda parte?", "La interna evalúa el sistema de la propia organización. La de segunda parte permite revisar a un proveedor u otra parte de la cadena según criterios definidos."], ["¿Cuánto dura una auditoría?", "Depende del número de procesos, instalaciones, turnos y criterios. La duración y modalidad se cotizan con el alcance."], ["¿Emiten certificados ISO?", "No se ofrece certificación ISO mediante este servicio. La auditoría de consultoría sirve para evaluar y mejorar el sistema."]],
+    "image": "auditoria-industrial", "image_alt": "Inspección técnica de instalaciones y equipos en una planta industrial"
+  },
+  "asuntos-regulatorios": {
+    "name": "Asuntos regulatorios", "title": "Orden documental para avanzar con claridad.",
+    "description": "Asesoría sanitaria SEREMI, resoluciones sanitarias, etiquetado nutricional y revisión documental de alimentos en Chile.",
+    "intro": "Revisamos antecedentes, productos y procesos para organizar el trabajo frente a exigencias sanitarias y de etiquetado.",
+    "problem": "Antecedentes dispersos, observaciones documentales o cambios de producto pueden frenar una gestión sanitaria. Te ayudamos a identificar qué revisar, completar y priorizar.",
+    "audience": "Emprendimientos alimentarios, establecimientos que necesitan preparar antecedentes sanitarios y empresas que elaboran o comercializan alimentos envasados.",
+    "includes": ["Revisión de antecedentes para resoluciones sanitarias", "Diagnóstico de condiciones y brechas documentales", "Acompañamiento en gestiones ante la autoridad sanitaria", "Revisión de etiquetado nutricional y declaración de alérgenos", "Organización de fichas y antecedentes técnicos", "Preparación documental frente a fiscalizaciones"],
+    "deliverables": ["Listado de antecedentes y brechas identificadas", "Observaciones técnicas sobre la documentación revisada", "Revisión de rotulado dentro del alcance contratado", "Plan de acciones y antecedentes pendientes"],
+    "steps": [["Delimitar", "Identificamos actividad, producto y gestión que necesitas abordar."], ["Revisar", "Contrastamos los antecedentes entregados y levantamos observaciones."], ["Preparar", "Organizamos documentos y acciones para atender las brechas."], ["Acompañar", "Revisamos consultas y observaciones dentro del alcance acordado."]],
+    "benefits": ["Antecedentes organizados para la gestión", "Brechas documentales identificadas", "Mayor claridad de los siguientes pasos"],
+    "faq": [["¿Garantizan una resolución sanitaria?", "La decisión corresponde a la autoridad sanitaria. El acompañamiento se enfoca en revisar antecedentes y preparar la gestión; no garantiza una aprobación."], ["¿Qué necesitan para revisar una etiqueta?", "Solicitamos la información del producto, su formulación y los antecedentes disponibles. En la propuesta definimos el alcance de la revisión."], ["¿Puedo consultar antes de iniciar un emprendimiento?", "Sí. Un diagnóstico inicial permite identificar antecedentes, prioridades y aspectos a revisar antes de preparar el proyecto."]],
+    "image": "laboratorio", "image_alt": "Material de laboratorio utilizado en análisis y control de calidad"
+  }
+}
