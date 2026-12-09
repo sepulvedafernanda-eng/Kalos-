@@ -1,0 +1,35 @@
+{
+  "preview": {
+    "status": 200,
+    "robots_headers": [
+      "noindex, nofollow",
+      "noindex"
+    ],
+    "robots_meta": [
+      "<meta name=\"robots\" data-indexable=\"true\" content=\"noindex,nofollow\">"
+    ],
+    "headers": {
+      "Content-Security-Policy": "default-src 'self'; frame-src 'none'; worker-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; script-src 'self' 'sha256-0P9yv4xjZKqaEjAKSzPFzlHiuNtUD3Bs/PVIrWlUke8=' 'sha256-1Ey7k6HhGlArv7gcqTop04tLKWg4g9WoPO+YtLwpyiw=' 'sha256-1pomrL/yZ0a02TWO1FyA1hakdwf5bRkKegivsisEObM=' 'sha256-DzM8b6Sg8Tat8m4b8+cMTqMigl9JQF5gQLs6NN+ZUjY=' 'sha256-E2dZnlvkwfdDwBbMmJGNIJCMVAjyMxR5ouuIYdSODzw=' 'sha256-GyI8cX0b4U+T1rP6vIv+r5poZEndK0Gn56d1qBhyhD8=' 'sha256-IimjMyL1H/ZffEQiYIQGNsiHnB3noPWr1gSZpWqX/6M=' 'sha256-IpdXTR4hijej8UrLh9Hzc2kfE9KB8y6aSGg1h7vM5fM=' 'sha256-O+tyWLrVd6r/6prXKLGM9INMsiG8NPZtMmUkncQ1LGU=' 'sha256-Qw4GZKn8lDNvbx3tZrmu2QI+QvZuJ9lJDQDOflBkZJM=' 'sha256-RT5xOp18H9vwFGiDYpNXy47PQ4MjXaWUvl0rPFo1XII=' 'sha256-UmaVQHR61RK1zB9E6VL9O8pX9+KhMZeWaGGp8c77iDU=' 'sha256-VQfnjHqaf8FENOKIJpfaWZ6ISB7TFp1dMvNQ5cc+fyI=' 'sha256-Yr23f2e2pTSCZL27KDSxkBXE5bPc4dhA5h8f3zNowYg=' 'sha256-aPJE7NjbPh2uGnM5eA54teB1oGT9xf0zWw9HI5FFC3U=' 'sha256-cDksbGYZ9y3OHmWF84K6TpzaMe4kIlrDJ6ng9ZUA6iA=' 'sha256-h82C62O/9JCUPUaqxfMUnMOHghL7FsfDjwJtAWIawZw=' 'sha256-iYHQR1xXHkJfIYCDF6yykwsJozxlPxQ23IzgIUG7VqY=' 'sha256-nhNuSnqciBq4p0KQelDzzjH1j6pYQ6T5CtgEldT3HvM=' 'sha256-pkE9nxO5MlJL+CRAyTsIJ2kQTy4SPcs7XReFI4seqoE=' 'sha256-xevZJAeMujwcS2wP8aYwLZQyrYbCBlVdHfY3qv/WEU4='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    }
+  },
+  "production": {
+    "status": 200,
+    "robots_headers": null,
+    "robots_meta": [
+      "<meta name=\"robots\" content=\"index,follow,max-image-preview:large\">"
+    ],
+    "headers": {
+      "Content-Security-Policy": "default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY"
+    }
+  }
+}
