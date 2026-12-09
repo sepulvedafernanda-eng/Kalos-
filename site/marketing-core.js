@@ -6,6 +6,12 @@
 })(typeof window === 'object' ? window : globalThis, function () {
   'use strict';
   const events = new Set(['whatsapp_click','form_start','generate_lead','booking_click','demo_request','cta_click','service_interest']);
+  const requestTypes = Object.freeze(['cotizacion','diagnostico','reunion','capacitacion','demo']);
+  const fieldLimits = Object.freeze({nombre:100,empresa:150,email:200,telefono:40,mensaje:4000,cargo:100,rubro:150});
+  function allowedQuery(params, name, allowed) {
+    const values=params.getAll(name);
+    return values.length===1 && allowed.includes(values[0]) ? values[0] : '';
+  }
   function validateLead(data, services) {
     const errors = {};
     if (!String(data.nombre || '').trim()) errors.nombre = 'Escribe tu nombre.';
@@ -17,6 +23,14 @@
     if (phone && (!/^[+()\d\s.-]+$/.test(phone) || phone.replace(/\D/g,'').length < 7 || phone.replace(/\D/g,'').length > 15)) errors.telefono = 'Revisa el teléfono: incluye entre 7 y 15 dígitos y el código de país.';
     if (!services.includes(data.servicio)) errors.servicio = 'Selecciona un servicio de interés.';
     if (!data.consentimiento) errors.consentimiento = 'Necesitamos tu autorización para gestionar esta solicitud.';
+    if (String(data.nombre || '').trim() && !/^[\p{L}\p{M} .’'\-]+$/u.test(String(data.nombre)) || (data.nombre && !/\p{L}/u.test(String(data.nombre)))) errors.nombre = 'Revisa el nombre: utiliza letras, espacios, puntos, apóstrofes o guiones.';
+    for (const [name,limit] of Object.entries(fieldLimits)) {
+      const value=String(data[name] || '');
+      if (value.length>limit) errors[name]=`El máximo permitido es de ${limit} caracteres.`;
+      const controls=name==='mensaje'?/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/:/[\u0000-\u001f\u007f]/;
+      if (controls.test(value)) errors[name]='Elimina los caracteres de control de este campo.';
+    }
+    if (data.tipo!==undefined && !requestTypes.includes(data.tipo)) errors.tipo='Selecciona un motivo de consulta válido.';
     return errors;
   }
   function cleanCampaign(params) {
@@ -65,5 +79,5 @@
       state() { return state; }
     });
   }
-  return Object.freeze({validateLead, cleanCampaign, createEvents, completeSubmission, canSend, createSubmissionGate});
+  return Object.freeze({allowedQuery, requestTypes, fieldLimits, validateLead, cleanCampaign, createEvents, completeSubmission, canSend, createSubmissionGate});
 });

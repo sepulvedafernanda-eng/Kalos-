@@ -1,8 +1,10 @@
 """Generate consistent CSP hashes and preview indexing protection after each build."""
 from pathlib import Path
-import base64, hashlib, json, re, sys
+import base64, hashlib, json, re, sys, os
 ROOT=Path(__file__).resolve().parents[1]
-preview='--preview' in sys.argv
+context=os.environ.get('CONTEXT','local')
+if context=='production' and '--preview' in sys.argv:raise SystemExit('Refusing preview noindex in production context')
+preview=context in {'deploy-preview','branch-deploy'} or '--preview' in sys.argv
 hashes=set()
 for p in (ROOT/'site').rglob('*.html'):
  text=p.read_text()
@@ -14,7 +16,7 @@ for p in (ROOT/'site').rglob('*.html'):
  p.write_text(text)
  for script in re.findall(r'<script type="application/ld\+json">(.*?)</script>',text):
   hashes.add("'sha256-"+base64.b64encode(hashlib.sha256(script.encode()).digest()).decode()+"'")
-csp="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; script-src 'self' "+' '.join(sorted(hashes))+"; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+csp="default-src 'self'; frame-src 'none'; worker-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; script-src 'self' "+' '.join(sorted(hashes))+"; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
 p=ROOT/'netlify.toml';p.write_text(re.sub(r'Content-Security-Policy = ".*?"','Content-Security-Policy = "'+csp+'"',p.read_text()))
 p=ROOT/'site/_headers';text=re.sub(r'Content-Security-Policy: .*','Content-Security-Policy: '+csp,p.read_text());text=re.sub(r'\n  X-Robots-Tag: .*','',text)
 if preview:text+='  X-Robots-Tag: noindex, nofollow\n'

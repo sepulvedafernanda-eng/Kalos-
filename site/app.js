@@ -73,8 +73,8 @@ if(form) {
   form.noValidate=true;
   const fields=form.elements;
   function setAllowed(name,value) { if(value && [...fields[name].options].some(option=>option.value===value)) fields[name].value=value; }
-  setAllowed('tipo',params.get('tipo'));
-  setAllowed('servicio',params.get('servicio'));
+  setAllowed('tipo',core.allowedQuery(params,'tipo',core.requestTypes));
+  setAllowed('servicio',core.allowedQuery(params,'servicio',config.services));
   const safeLabel=value=>(value||'').replace(/[^\p{L}\p{N} ._-]/gu,'').slice(0,120);
   fields.curso.value=safeLabel(params.get('curso'));
   fields.categoria.value=safeLabel(params.get('categoria'));
@@ -102,13 +102,13 @@ if(form) {
   }
   fields.tipo.addEventListener('change',updateWhatsapp);fields.servicio.addEventListener('change',updateWhatsapp);updateWhatsapp();
   function validate() {
-    const errors=core.validateLead({nombre:fields.nombre.value,empresa:fields.empresa.value,email:fields.email.value,telefono:fields.telefono.value,servicio:fields.servicio.value,consentimiento:fields.consentimiento.checked},config.services);
+    const errors=core.validateLead({nombre:fields.nombre.value,empresa:fields.empresa.value,email:fields.email.value,telefono:fields.telefono.value,servicio:fields.servicio.value,consentimiento:fields.consentimiento.checked,mensaje:fields.mensaje.value,cargo:fields.cargo.value,rubro:fields.rubro.value,tipo:fields.tipo.value},config.services);
     form.querySelectorAll('[data-error-for]').forEach(el=>{el.textContent=errors[el.dataset.errorFor]||'';});
-    for(const name of ['nombre','empresa','email','telefono','servicio','consentimiento']) fields[name].setAttribute('aria-invalid',String(!!errors[name]));
+    for(const name of ['nombre','empresa','email','telefono','servicio','consentimiento','mensaje','cargo','rubro','tipo']) fields[name].setAttribute('aria-invalid',String(!!errors[name]));
     const summary=form.querySelector('.form-errors');summary.hidden=!Object.keys(errors).length;summary.textContent=[...new Set(Object.values(errors))].join(' ');
     return errors;
   }
-  for(const field of ['nombre','empresa','email','telefono','servicio','consentimiento']) fields[field].addEventListener('input',()=>{if(form.querySelector('[aria-invalid="true"]')) validate();});
+  for(const field of ['nombre','empresa','email','telefono','servicio','consentimiento','mensaje','cargo','rubro','tipo']) fields[field].addEventListener('input',()=>{if(form.querySelector('[aria-invalid="true"]')) validate();});
   form.addEventListener('submit',async event=>{
     event.preventDefault();
     if(gate.state()!=='idle')return;
