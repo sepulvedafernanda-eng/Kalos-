@@ -3,7 +3,7 @@ import '../../site/marketing-core.js';
 import {services} from '../shared/form-config.js';
 const core=globalThis.KalosCore;
 const MAX_BODY=32768;
-const errorHeaders={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY','Referrer-Policy':'strict-origin-when-cross-origin','Permissions-Policy':'camera=(), microphone=(), geolocation=()', 'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",'X-Robots-Tag':'noindex, nofollow'};
+const errorHeaders={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY','Referrer-Policy':'strict-origin-when-cross-origin','Permissions-Policy':'camera=(), microphone=(), geolocation=()', 'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'", 'Strict-Transport-Security':'max-age=31536000; includeSubDomains'};
 function fail(request,status,message) {
   if(request.headers.get('accept')?.includes('application/json')) return Response.json({ok:false,message},{status,headers:errorHeaders});
   // Fixed messages only. Never interpolate a submitted field, URL or provider response.
@@ -34,9 +34,11 @@ export function createGuard({env=key=>globalThis.Netlify.env.get(key),fetcher=gl
     if(params.get('form-name')!=='solicitud-comercial')return fail(request,400,'Usa el formulario de contacto para enviar tu solicitud.');
     if(params.get('bot-field'))return fail(request,422,'No pudimos procesar la solicitud. Puedes contactar por WhatsApp.');
     const data=Object.fromEntries(params);
-    if(data.contacto_sin_js && (!data.email && !data.telefono)) {
+    if(data.contacto_sin_js && (!String(data.email||'').trim() && !String(data.telefono||'').trim())) {
       if(data.contacto_sin_js.length>254)return fail(request,422,'Revisa el dato de contacto.');
       if(data.contacto_sin_js.includes('@'))data.email=data.contacto_sin_js;else data.telefono=data.contacto_sin_js;
+      // Normalize native fallback into the provider's standard contact fields too.
+      params.set('email',data.email||'');params.set('telefono',data.telefono||'');body=params.toString();
     }
     const errors=core.validateLead({...data,consentimiento:data.consentimiento==='aceptado'},services);
     if(Object.keys(errors).length || !core.requestTypes.includes(data.tipo))return fail(request,422,'Revisa los campos obligatorios, sus formatos y el consentimiento antes de reintentar.');
@@ -52,7 +54,7 @@ export function createGuard({env=key=>globalThis.Netlify.env.get(key),fetcher=gl
         if(!result || result.success!==true || result.hostname!==new URL(request.url).hostname || result.action!=='contact')return fail(request,422,'La verificación antispam expiró o no es válida. Reintenta desde el formulario.');
       }catch{return fail(request,503,'No pudimos verificar la protección antispam. Reintenta o contacta por WhatsApp.');}
     }
-    // Pass the original body exactly once to Netlify Forms. Do not return a fabricated success.
+    // Pass the validated body exactly once to Netlify Forms. Do not return a fabricated success.
     const response=await context.next(new Request(request,{body}));
     // This header is diagnostic only, never proof that Netlify stored a submission.
     const forwarded=new Response(response.body,response);
