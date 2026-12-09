@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/marketing.test.cjs
+      - run: node --test tests/marketing.test.cjs tests/contact-guard.test.mjs
       - run: python3 scripts/test_conversion.py
       - run: python3 scripts/test_security.py
   lighthouse:

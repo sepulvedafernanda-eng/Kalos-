@@ -27,6 +27,7 @@ const seen = new Set(Array.isArray(storedEvents)?storedEvents:[]);
 const conversion = core.createEvents({services:config.services, seen, remember:() => saveSession('kalos:events:v3',[...seen].slice(-150)), dispatch: detail => {
   window.dispatchEvent(new CustomEvent('kalos:conversion',{detail}));
   if (isTestPage) return;
+  // Antes de agregar analítica/publicidad: revisar CSP, banner de consentimiento y política de privacidad.
   // Fail closed: no provider scripts are loaded here. Adapters must be separately reviewed and installed.
   for (const provider of ['ga4','gtm','meta']) {
     if (core.canSend(provider,config.marketing,consent) && typeof window.KalosAdapters?.[provider]==='function') {try {window.KalosAdapters[provider](Object.freeze({...detail}));}catch { /* An adapter failure never changes successful form reception. */ }}
@@ -116,11 +117,12 @@ if(form) {
     if(fields['bot-field'].value){status.textContent='No pudimos procesar la solicitud. Usa los datos de contacto indicados.';return;}
     if(['localhost','127.0.0.1','[::1]'].includes(location.hostname)||location.protocol==='file:'){status.textContent='Vista local: no se ha enviado la solicitud. El envío real requiere Netlify Forms.';return;}
     if(form.hasAttribute('data-netlify')){status.textContent='La recepción web todavía no está habilitada. Contacta a KALOS por WhatsApp o correo.';return;}
+    if(form.dataset.turnstile==='true' && !fields['cf-turnstile-response']?.value){status.textContent='Completa la verificación antispam antes de enviar.';return;}
     if(!gate.start())return;
     button.disabled=true;form.setAttribute('aria-busy','true');status.textContent='Enviando solicitud…';
     fields.submitted_at.value=new Date().toISOString();
     try {
-      const response=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});
+      const response=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded','Accept':'application/json'},body:new URLSearchParams(new FormData(form)).toString()});
       if(!response.ok)throw new Error('Unconfirmed response');
       gate.succeed();draft.complete=true;saveSession(draftKey,draft);
       core.completeSubmission({emit:conversion,id:draft.id,type:fields.tipo.value,service:fields.servicio.value,isTest:isTestPage});
@@ -130,7 +132,7 @@ if(form) {
       try {sessionStorage.removeItem(campaignKey);}catch{}
       if(saveSession('kalos:receipt:v3',receipt))location.assign('/gracias/');
     } catch {
-      gate.fail();button.disabled=false;form.setAttribute('aria-busy','false');status.textContent='No pudimos confirmar la recepción. Puedes reintentar con el mismo identificador o contactar por WhatsApp. Tus datos permanecen en el formulario.';
+      gate.fail();if(form.dataset.turnstile==='true')window.turnstile?.reset();button.disabled=false;form.setAttribute('aria-busy','false');status.textContent='No pudimos confirmar la recepción. Puedes reintentar con el mismo identificador o contactar por WhatsApp. Tus datos permanecen en el formulario.';
     }
   });
 }

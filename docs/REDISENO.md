@@ -8,7 +8,7 @@ Fecha: 4 de diciembre de 2026. Base: commit `3604934`. Rama: `redesign/kalos-v2`
 
 Se revisó el repositorio público `sepulvedafernanda-eng/Kalos-` y se confirmó una respuesta HTTP 200 de https://kalos-consultora.netlify.app/. La auditoría detallada corresponde al código de la revisión base; no se verificó que el despliegue publicado use exactamente ese commit.
 
-**Mantener:** HTML/CSS estáticos, Netlify con carpeta `site`, fuentes locales, logo existente, WhatsApp +56 9 8769 5102, correo sepulveda.fernanda@gmail.com y LinkedIn profesional. Mantener el perfil de Fernanda Sepúlveda, experiencia de más de 14 años y los servicios complementarios mediante partners. Las credenciales se transcriben del sitio/repo: no se verificaron diplomas ni registros externos.
+**Mantener:** HTML/CSS estáticos, Netlify con carpeta `site`, fuentes locales, logo existente, WhatsApp +56 9 8769 5102, correo [correo personal retirado] y LinkedIn profesional. Mantener el perfil de Fernanda Sepúlveda, experiencia de más de 14 años y los servicios complementarios mediante partners. Las credenciales se transcriben del sitio/repo: no se verificaron diplomas ni registros externos.
 
 **Mejorar:** página única con navegación por anclas, titulares extensos en mayúsculas, concentración de servicios y CTA poco diferenciados. Faltaban páginas individuales, formulario, confirmación, sitemap, metadatos por servicio y una presentación diferenciada de tecnología. No había menú móvil desplegable. La política CSP anterior prohibía scripts y formularios: adecuada al sitio anterior, incompatible con las nuevas funciones.
 

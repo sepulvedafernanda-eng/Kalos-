@@ -22,9 +22,18 @@
   },
   "privacy": {
     "consent_version": "2026-12-v3",
-    "optional_measurement_default": false
+    "optional_measurement_default": false,
+    "retention_months": 12
   },
   "contact": {
     "public_email": null
+  },
+  "site": {
+    "production_url": "https://kalos-consultora.netlify.app"
+  },
+  "security": {
+    "turnstile": {
+      "site_key": "SITE_KEY_AQUI"
+    }
   }
 }
