@@ -1,6 +1,6 @@
 // Runs before Netlify Forms on POST requests. No dependencies or secret logging.
 import '../../site/marketing-core.js';
-import {services} from '../shared/form-config.js';
+import {services,turnstileEnabled} from '../shared/form-config.js';
 const core=globalThis.KalosCore;
 const MAX_BODY=32768;
 const errorHeaders={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY','Referrer-Policy':'strict-origin-when-cross-origin','Permissions-Policy':'camera=(), microphone=(), geolocation=()', 'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'", 'Strict-Transport-Security':'max-age=31536000; includeSubDomains'};
@@ -18,7 +18,7 @@ async function boundedBody(request) {
   const bytes=new Uint8Array(length);let offset=0;for(const value of chunks){bytes.set(value,offset);offset+=value.byteLength;}
   return new TextDecoder('utf-8',{fatal:true}).decode(bytes);
 }
-export function createGuard({env=key=>globalThis.Netlify.env.get(key),fetcher=globalThis.fetch}={}) {
+export function createGuard({env=key=>globalThis.Netlify.env.get(key),fetcher=globalThis.fetch,enabled=turnstileEnabled}={}) {
   return async function guard(request,context) {
     if(request.method!=='POST')return;
     if((request.headers.get('content-type')||'').split(';')[0].trim()!=='application/x-www-form-urlencoded')return fail(request,415,'Usa el formulario de contacto para enviar tu solicitud.');
@@ -44,7 +44,8 @@ export function createGuard({env=key=>globalThis.Netlify.env.get(key),fetcher=gl
     if(Object.keys(errors).length || !core.requestTypes.includes(data.tipo))return fail(request,422,'Revisa los campos obligatorios, sus formatos y el consentimiento antes de reintentar.');
     const flag=env('TURNSTILE_ENABLED')||'false';
     if(!['true','false'].includes(flag))return fail(request,503,'La recepción está temporalmente no disponible. Puedes contactar por WhatsApp.');
-    if(flag==='true') {
+    // A compiled active policy cannot be weakened by a missing/wrong runtime scope.
+    if(enabled || flag==='true') {
       const secret=env('TURNSTILE_SECRET_KEY');const token=data['cf-turnstile-response'];
       if(!secret || secret==='SECRET_KEY_AQUI')return fail(request,503,'La verificación antispam no está configurada. Puedes contactar por WhatsApp.');
       if(!token || token.length>2048)return fail(request,422,'Completa la verificación antispam antes de enviar.');

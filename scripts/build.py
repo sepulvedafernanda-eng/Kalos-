@@ -194,4 +194,4 @@ print('Generated static pages with centralized service, product, course, media a
 # Generated server allowlist; keep the browser and Edge handler in sync without dependencies.
 edge_config=ROOT/'netlify/shared/form-config.js'
 edge_config.parent.mkdir(parents=True,exist_ok=True)
-edge_config.write_text('export const services = '+json.dumps(list(SERVICE_LABELS))+';\n')
+edge_config.write_text('export const services = '+json.dumps(list(SERVICE_LABELS))+';\nexport const turnstileEnabled = '+json.dumps(turnstile['enabled'])+';\n')

@@ -21,7 +21,7 @@
     "campaign_ids": {}
   },
   "privacy": {
-    "consent_version": "2026-12-v3",
+    "consent_version": "2026-12-security-2",
     "optional_measurement_default": false,
     "retention_months": 12
   },
