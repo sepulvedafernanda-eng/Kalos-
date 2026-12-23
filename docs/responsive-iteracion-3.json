@@ -1,0 +1,47 @@
+[
+  {
+    "route": "/contacto/",
+    "documentWidth": 320,
+    "width": 320
+  },
+  {
+    "route": "/soluciones/seremiok/",
+    "documentWidth": 320,
+    "width": 320
+  },
+  {
+    "route": "/tecnologia/",
+    "documentWidth": 320,
+    "width": 320
+  },
+  {
+    "route": "/contacto/",
+    "documentWidth": 768,
+    "width": 768
+  },
+  {
+    "route": "/soluciones/seremiok/",
+    "documentWidth": 768,
+    "width": 768
+  },
+  {
+    "route": "/tecnologia/",
+    "documentWidth": 768,
+    "width": 768
+  },
+  {
+    "route": "/contacto/",
+    "documentWidth": 1440,
+    "width": 1440
+  },
+  {
+    "route": "/soluciones/seremiok/",
+    "documentWidth": 1440,
+    "width": 1440
+  },
+  {
+    "route": "/tecnologia/",
+    "documentWidth": 1440,
+    "width": 1440
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "consultoria-ia",
+    "route": "tecnologia/consultoria-ia",
+    "name": "Consultoría en inteligencia artificial",
+    "title": "Consultoría en inteligencia artificial para empresas en Chile",
+    "description": "Asesoría en IA empresarial: diagnóstico, estrategia de adopción, casos de uso, productividad y gobernanza responsable para organizaciones en Chile.",
+    "intro": "Identificamos dónde la inteligencia artificial aporta valor real y cómo incorporarla de manera responsable, segura y alineada con tus procesos.",
+    "audience": "Gerencias, equipos administrativos, áreas de operaciones y TI de empresas que quieren adoptar IA con criterio.",
+    "scope": [
+      "Diagnóstico de madurez y necesidades",
+      "Identificación y priorización de casos de uso",
+      "Evaluación de herramientas y requisitos de datos",
+      "Hoja de ruta de adopción y gobernanza",
+      "Definición de indicadores y capacitación asociada"
+    ],
+    "deliverables": [
+      "Mapa de oportunidades",
+      "Priorización por impacto, esfuerzo y riesgo",
+      "Plan de implementación y próximos pasos"
+    ],
+    "faq": [
+      [
+        "¿Necesitamos contar con herramientas de IA?",
+        "No necesariamente. Revisamos los accesos, licencias y restricciones existentes antes de recomendar herramientas."
+      ],
+      [
+        "¿Se puede trabajar con información confidencial?",
+        "Definimos límites de uso y revisamos políticas y permisos; no es necesario compartir datos sensibles en un diagnóstico inicial."
+      ]
+    ],
+    "related": [
+      "automatizacion",
+      "agentes-ia",
+      "formacion-ia"
+    ],
+    "kind": "cotizacion",
+    "note": "El alcance, plazo, accesos y condiciones se acuerdan antes de iniciar."
+  },
+  {
+    "id": "automatizacion",
+    "route": "tecnologia/automatizacion",
+    "name": "Automatización de procesos",
+    "title": "Automatización de procesos empresariales en Chile",
+    "description": "Diseño e implementación de flujos de trabajo y automatización empresarial con Power Automate, n8n y conectores según alcance.",
+    "intro": "Reducimos tareas repetitivas mediante flujos que conectan las herramientas y personas adecuadas.",
+    "audience": "Equipos administrativos, comerciales, operaciones, calidad y tecnología.",
+    "scope": [
+      "Levantamiento y priorización de procesos",
+      "Diseño de disparadores, acciones y condiciones",
+      "Integración con herramientas y servicios autorizados",
+      "Pruebas de errores, excepciones y seguimiento",
+      "Documentación y transferencia al equipo"
+    ],
+    "deliverables": [
+      "Mapa del flujo",
+      "Prototipo o automatización según alcance",
+      "Pruebas y guía de operación"
+    ],
+    "faq": [
+      [
+        "¿Qué herramientas utilizan?",
+        "Evaluamos Power Automate, n8n y otras opciones según licencias, seguridad, integraciones y requisitos."
+      ],
+      [
+        "¿Se automatiza cualquier tarea?",
+        "No. Primero analizamos estabilidad del proceso, datos disponibles y controles humanos."
+      ]
+    ],
+    "related": [
+      "agentes-ia",
+      "transformacion-digital",
+      "formacion-agentes"
+    ],
+    "kind": "cotizacion",
+    "note": "El alcance, plazo, accesos y condiciones se acuerdan antes de iniciar."
+  },
+  {
+    "id": "agentes-ia",
+    "route": "tecnologia/agentes-ia",
+    "name": "Agentes de inteligencia artificial",
+    "title": "Desarrollo de agentes de inteligencia artificial para empresas",
+    "description": "Diseño y desarrollo de agentes de IA para asistencia empresarial, documentación y flujos integrados con Copilot Studio y n8n.",
+    "intro": "Diseñamos asistentes para tareas concretas, con instrucciones, conocimiento autorizado y límites de actuación.",
+    "audience": "Equipos de TI, innovación, soporte y áreas de negocio que buscan asistentes orientados a procesos.",
+    "scope": [
+      "Definición de propósito, usuarios y límites",
+      "Configuración de instrucciones y fuentes autorizadas",
+      "Diseño de acciones e integración de flujos",
+      "Pruebas de respuestas, permisos y escalamiento humano",
+      "Plan de operación y evaluación"
+    ],
+    "deliverables": [
+      "Diseño funcional",
+      "Prototipo o implementación acordada",
+      "Guía de uso, pruebas y mantenimiento"
+    ],
+    "faq": [
+      [
+        "¿Puede un agente tomar decisiones automáticamente?",
+        "Depende del riesgo y del alcance. Definimos permisos y revisiones humanas antes de automatizar acciones."
+      ],
+      [
+        "¿Se puede integrar Microsoft 365?",
+        "Se evalúan licencias, conectores y políticas del entorno antes de confirmar viabilidad."
+      ]
+    ],
+    "related": [
+      "consultoria-ia",
+      "automatizacion",
+      "formacion-agentes"
+    ],
+    "kind": "cotizacion",
+    "note": "El alcance, plazo, accesos y condiciones se acuerdan antes de iniciar."
+  },
+  {
+    "id": "transformacion-digital",
+    "route": "tecnologia/transformacion-digital",
+    "name": "Transformación digital",
+    "title": "Consultoría en transformación digital y digitalización de procesos",
+    "description": "Digitalización de registros, documentación, soluciones web a medida, integración de sistemas e indicadores para empresas en Chile.",
+    "intro": "Conectamos procesos, información y herramientas digitales para mejorar la trazabilidad y el seguimiento del trabajo.",
+    "audience": "Empresas que gestionan registros dispersos, tareas manuales y herramientas desconectadas.",
+    "scope": [
+      "Levantamiento de procesos y registros",
+      "Digitalización documental y formularios",
+      "Evaluación de soluciones web e integración de sistemas",
+      "Indicadores y dashboards de gestión",
+      "Plan de adopción y mejora"
+    ],
+    "deliverables": [
+      "Diagnóstico y diseño de solución",
+      "Prototipo o implementación según propuesta",
+      "Documentación y plan de seguimiento"
+    ],
+    "faq": [
+      [
+        "¿Es necesario reemplazar los sistemas actuales?",
+        "No siempre. Revisamos si se pueden aprovechar las herramientas existentes."
+      ],
+      [
+        "¿Pueden desarrollar soluciones a medida?",
+        "Evaluamos necesidades, viabilidad técnica y alcance antes de comprometer un desarrollo."
+      ]
+    ],
+    "related": [
+      "automatizacion",
+      "consultoria-ia",
+      "seremiok",
+      "kalostasks"
+    ],
+    "kind": "cotizacion",
+    "note": "El alcance, plazo, accesos y condiciones se acuerdan antes de iniciar."
+  },
+  {
+    "id": "ciberseguridad",
+    "route": "tecnologia/ciberseguridad",
+    "name": "Ciberseguridad empresarial",
+    "title": "Consultoría en ciberseguridad para empresas en Chile",
+    "description": "Diagnóstico y apoyo en seguridad de la información, riesgos digitales, protección de datos y continuidad operacional con especialistas.",
+    "intro": "Ayudamos a reconocer riesgos digitales y definir medidas proporcionales para proteger la información y la operación.",
+    "audience": "Organizaciones que buscan fortalecer controles y cultura de seguridad, con apoyo de partners especializados.",
+    "scope": [
+      "Levantamiento de riesgos y controles existentes",
+      "Revisión de accesos y políticas de seguridad",
+      "Orientación en protección de datos y continuidad",
+      "Priorización de medidas preventivas y respuesta",
+      "Plan de concientización y formación"
+    ],
+    "deliverables": [
+      "Diagnóstico de brechas acordado",
+      "Plan de medidas priorizadas",
+      "Recomendaciones de seguimiento"
+    ],
+    "faq": [
+      [
+        "¿Ofrecen pruebas técnicas especializadas?",
+        "La viabilidad y el alcance técnico se definen con los especialistas correspondientes."
+      ],
+      [
+        "¿La asesoría reemplaza una auditoría o certificación?",
+        "No. El alcance de una evaluación o certificación independiente debe definirse aparte."
+      ]
+    ],
+    "related": [
+      "iso-27001",
+      "formacion-ciberseguridad"
+    ],
+    "kind": "cotizacion",
+    "note": "Servicio coordinado con partners especializados; responsabilidades y alcance se definen en la propuesta."
+  },
+  {
+    "id": "iso-27001",
+    "route": "tecnologia/iso-27001",
+    "name": "Consultoría ISO 27001",
+    "title": "Consultoría ISO 27001 y seguridad de la información en Chile",
+    "description": "Apoyo en diagnóstico, planificación e implementación de sistemas de gestión de seguridad de la información ISO 27001 con partners especializados.",
+    "intro": "Organiza la gestión de seguridad de la información mediante un enfoque de riesgos, controles y mejora continua.",
+    "audience": "Empresas que necesitan preparar, implementar o fortalecer un sistema de gestión de seguridad de la información.",
+    "scope": [
+      "Diagnóstico de brechas del sistema",
+      "Definición de alcance y priorización de riesgos",
+      "Apoyo en políticas, controles y documentación",
+      "Plan de implementación y seguimiento",
+      "Preparación para evaluaciones independientes según alcance"
+    ],
+    "deliverables": [
+      "Informe de brechas",
+      "Hoja de ruta y responsables",
+      "Documentación y seguimiento acordados"
+    ],
+    "faq": [
+      [
+        "¿Kalos emite la certificación ISO 27001?",
+        "No. Una eventual certificación corresponde a un organismo certificador independiente."
+      ],
+      [
+        "¿Se puede partir con un diagnóstico?",
+        "Sí. El diagnóstico permite definir prioridades y profundidad del acompañamiento."
+      ]
+    ],
+    "related": [
+      "ciberseguridad",
+      "formacion-ciberseguridad"
+    ],
+    "kind": "cotizacion",
+    "note": "Servicio desarrollado con especialistas y partners; no incluye certificación independiente."
+  },
+  {
+    "id": "formacion-ia",
+    "route": "formacion/inteligencia-artificial",
+    "name": "Capacitación en inteligencia artificial",
+    "title": "Capacitación en inteligencia artificial para empresas en Chile",
+    "description": "Programas corporativos de IA generativa, productividad con Copilot y agentes de IA; sesiones sincrónicas y prácticas adaptadas a cada equipo.",
+    "intro": "Formación corporativa que conecta la inteligencia artificial con tareas reales, objetivos empresariales y uso responsable.",
+    "audience": "Equipos administrativos, profesionales, jefaturas y áreas TI, según nivel y necesidades.",
+    "scope": [
+      "Fundamentos y aplicaciones de IA generativa",
+      "Diseño y optimización de prompts",
+      "Productividad con Microsoft 365 Copilot",
+      "Agentes de IA y automatización según perfil",
+      "Verificación crítica y uso responsable"
+    ],
+    "deliverables": [
+      "Materiales y guías",
+      "Práctica guiada y retroalimentación",
+      "Certificados digitales de aprobación e informe de cierre según propuesta"
+    ],
+    "faq": [
+      [
+        "¿Se necesita experiencia previa en IA?",
+        "Los contenidos se adaptan al nivel inicial, intermedio o avanzado."
+      ],
+      [
+        "¿Se puede evaluar franquicia SENCE?",
+        "Según programa, elegibilidad y cotización; no se garantiza cobertura ni código."
+      ]
+    ],
+    "related": [
+      "formacion-copilot",
+      "formacion-agentes",
+      "consultoria-ia"
+    ],
+    "kind": "capacitacion",
+    "note": "Formación sincrónica con enfoque 70% práctico y 30% fundamentos. Duración, licencias y condiciones por acordar."
+  },
+  {
+    "id": "formacion-copilot",
+    "route": "formacion/copilot",
+    "name": "Microsoft 365 Copilot",
+    "title": "Curso Microsoft 365 Copilot para empresas en Chile",
+    "description": "Capacitación corporativa práctica en Microsoft 365 Copilot, IA generativa, prompts, Word, Excel, Outlook y PowerPoint.",
+    "intro": "Integra IA generativa en el trabajo cotidiano con ejercicios adaptados a cada área y una evaluación crítica de resultados.",
+    "audience": "Profesionales, equipos administrativos, jefaturas y gerencias que utilizan Microsoft 365.",
+    "scope": [
+      "Fundamentos de IA generativa y diseño de prompts",
+      "Aplicaciones en Word y Outlook",
+      "Análisis en Excel y presentaciones PowerPoint",
+      "Verificación de resultados y uso responsable"
+    ],
+    "deliverables": [
+      "Materiales de apoyo",
+      "Ejercicios guiados y retroalimentación",
+      "Certificado de aprobación e informe de cierre según condiciones"
+    ],
+    "faq": [
+      [
+        "¿Se requiere licencia de Copilot?",
+        "Para ejercicios en Microsoft 365 Copilot se requieren licencias y accesos habilitados, que se revisan antes del curso."
+      ],
+      [
+        "¿El curso tiene fechas abiertas?",
+        "Se cotiza y coordina en modalidad corporativa, según disponibilidad."
+      ]
+    ],
+    "related": [
+      "formacion-ia",
+      "formacion-agentes"
+    ],
+    "kind": "capacitacion",
+    "note": "Sesiones sincrónicas: 70% práctica y 30% fundamentos. Duración y alternativa SENCE se evalúan caso a caso."
+  },
+  {
+    "id": "formacion-agentes",
+    "route": "formacion/agentes-ia",
+    "name": "Agentes de IA y automatizaciones",
+    "title": "Curso de agentes de IA y automatización para empresas",
+    "description": "Taller corporativo de Copilot Studio, Power Automate y n8n para diseñar agentes, automatizar flujos e integrar herramientas.",
+    "intro": "Aprende a construir agentes y flujos conectados mediante ejercicios vinculados a los procesos de tu organización.",
+    "audience": "Equipos TI, innovación y profesionales que requieren automatizar flujos, según conocimientos previos.",
+    "scope": [
+      "Instrucciones, conocimiento y creación de agentes",
+      "Copilot Studio y entornos autorizados",
+      "Power Automate: disparadores, acciones y conectores",
+      "n8n: nodos, integraciones y flujos con IA",
+      "Pruebas, gobernanza y selección de herramientas"
+    ],
+    "deliverables": [
+      "Materiales y guías",
+      "Ejercicio evaluado con agente y flujo",
+      "Retroalimentación, certificado e informe según propuesta"
+    ],
+    "faq": [
+      [
+        "¿Se necesita programar?",
+        "El enfoque de introducción utiliza herramientas de bajo código; los requisitos se ajustan al proyecto."
+      ],
+      [
+        "¿Qué necesitamos para la práctica?",
+        "Accesos, licencias y entornos definidos en coordinación previa; no se presupone acceso a datos ni conectores."
+      ]
+    ],
+    "related": [
+      "formacion-copilot",
+      "agentes-ia",
+      "automatizacion"
+    ],
+    "kind": "capacitacion",
+    "note": "Modalidad sincrónica, 70% práctica y 30% fundamentos. Duración y requisitos según propuesta."
+  },
+  {
+    "id": "formacion-ciberseguridad",
+    "route": "formacion/ciberseguridad",
+    "name": "Capacitación en ciberseguridad",
+    "title": "Cursos de ciberseguridad para empresas en Chile",
+    "description": "Formación corporativa en ciberseguridad inicial, intermedia y avanzada: prevención, protección de información, riesgos e ISO 27001.",
+    "intro": "Fortalece la cultura de seguridad digital con un programa adaptado a los perfiles y riesgos de tu empresa.",
+    "audience": "Equipos operativos y administrativos, jefaturas, responsables de seguridad y gestión de riesgos.",
+    "scope": [
+      "Nivel inicial: phishing, fraudes, contraseñas, MFA y reporte",
+      "Nivel intermedio: protección de accesos, correo y nube; detección y respuesta inicial",
+      "Nivel avanzado: evaluación de riesgos, controles, continuidad, incidentes e ISO 27001"
+    ],
+    "deliverables": [
+      "Materiales de apoyo",
+      "Ejercicios y evaluación con retroalimentación",
+      "Certificados digitales de aprobación e informe de cierre según propuesta"
+    ],
+    "faq": [
+      [
+        "¿El programa se adapta por nivel?",
+        "Sí. Revisamos la audiencia, los conocimientos previos y los riesgos de su contexto."
+      ],
+      [
+        "¿Tiene franquicia SENCE?",
+        "Los programas de 8 y 16 horas pueden evaluarse según elegibilidad y cotización, sin garantizar cobertura."
+      ]
+    ],
+    "related": [
+      "ciberseguridad",
+      "iso-27001",
+      "formacion-ia"
+    ],
+    "kind": "capacitacion",
+    "note": "Formación sincrónica, 70% práctica y 30% fundamentos. Duración, condiciones y disponibilidad sujetas a propuesta."
+  }
+]

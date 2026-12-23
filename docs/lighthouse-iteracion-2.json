@@ -1,0 +1,35 @@
+{
+  "home": {
+    "url": "http://localhost:8080/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "label_content_name_mismatch": null
+  },
+  "contact": {
+    "url": "http://localhost:8080/contacto/",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "label_content_name_mismatch": null
+  },
+  "training": {
+    "url": "http://localhost:8080/formacion/",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "label_content_name_mismatch": null
+  },
+  "source": {
+    "commit": "f722a7fa1e36217b5fba73ffe25be31ab76c7ea7",
+    "workflow": "https://github.com/sepulvedafernanda-eng/Kalos-/actions/runs/47458464555",
+    "environment": "GitHub Actions: sitio estático generado, servidor local del runner; no medición de red Netlify"
+  }
+}

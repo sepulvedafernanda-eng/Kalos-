@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: email alone is accepted; optional message, title and industry are unnecessary
+ok 1 - email alone is accepted; optional message, title and industry are unnecessary
+  ---
+  duration_ms: 2.178643
+  type: 'test'
+  ...
+# Subtest: phone alone is accepted
+ok 2 - phone alone is accepted
+  ---
+  duration_ms: 0.332048
+  type: 'test'
+  ...
+# Subtest: neither contact channel is rejected
+ok 3 - neither contact channel is rejected
+  ---
+  duration_ms: 0.219669
+  type: 'test'
+  ...
+# Subtest: invalid email and malformed phone are rejected
+ok 4 - invalid email and malformed phone are rejected
+  ---
+  duration_ms: 0.261636
+  type: 'test'
+  ...
+# Subtest: consent and service are mandatory
+ok 5 - consent and service are mandatory
+  ---
+  duration_ms: 0.268309
+  type: 'test'
+  ...
+# Subtest: blank names and companies are rejected
+ok 6 - blank names and companies are rejected
+  ---
+  duration_ms: 0.174672
+  type: 'test'
+  ...
+# Subtest: events whitelist prevents transmitting personal or unrecognized data
+ok 7 - events whitelist prevents transmitting personal or unrecognized data
+  ---
+  duration_ms: 1.440194
+  type: 'test'
+  ...
+# Subtest: form_start is emitted only once for a form identity
+ok 8 - form_start is emitted only once for a form identity
+  ---
+  duration_ms: 0.422701
+  type: 'test'
+  ...
+# Subtest: successful lead and demo events are deduplicated independently
+ok 9 - successful lead and demo events are deduplicated independently
+  ---
+  duration_ms: 0.690538
+  type: 'test'
+  ...
+# Subtest: preview/test submissions never produce commercial conversions
+ok 10 - preview/test submissions never produce commercial conversions
+  ---
+  duration_ms: 0.598209
+  type: 'test'
+  ...
+# Subtest: a persisted ledger prevents conversion duplicates after reload
+ok 11 - a persisted ledger prevents conversion duplicates after reload
+  ---
+  duration_ms: 0.221114
+  type: 'test'
+  ...
+# Subtest: booking_confirmed cannot be forged with a click or public browser emitter
+ok 12 - booking_confirmed cannot be forged with a click or public browser emitter
+  ---
+  duration_ms: 0.13149
+  type: 'test'
+  ...
+# Subtest: pending and completed submission gates prevent double sending; failures permit retry
+ok 13 - pending and completed submission gates prevent double sending; failures permit retry
+  ---
+  duration_ms: 0.203495
+  type: 'test'
+  ...
+# Subtest: tracking requires configuration plus specific opt-in
+ok 14 - tracking requires configuration plus specific opt-in
+  ---
+  duration_ms: 0.282343
+  type: 'test'
+  ...
+# Subtest: consent withdrawal and analytics owner prevent provider duplication
+ok 15 - consent withdrawal and analytics owner prevent provider duplication
+  ---
+  duration_ms: 0.137294
+  type: 'test'
+  ...
+# Subtest: missing provider identifiers fail closed
+ok 16 - missing provider identifiers fail closed
+  ---
+  duration_ms: 0.10296
+  type: 'test'
+  ...
+# Subtest: UTM capture strips email, URLs, markup and control characters
+ok 17 - UTM capture strips email, URLs, markup and control characters
+  ---
+  duration_ms: 0.628333
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 134.308716

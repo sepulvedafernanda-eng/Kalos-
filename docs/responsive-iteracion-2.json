@@ -1,0 +1,62 @@
+[
+  {
+    "route": "/",
+    "documentWidth": 320,
+    "width": 320
+  },
+  {
+    "route": "/formacion/",
+    "documentWidth": 320,
+    "width": 320
+  },
+  {
+    "route": "/tecnologia/seremiok/",
+    "documentWidth": 320,
+    "width": 320
+  },
+  {
+    "route": "/contacto/",
+    "documentWidth": 320,
+    "width": 320
+  },
+  {
+    "route": "/",
+    "documentWidth": 768,
+    "width": 768
+  },
+  {
+    "route": "/formacion/",
+    "documentWidth": 768,
+    "width": 768
+  },
+  {
+    "route": "/tecnologia/seremiok/",
+    "documentWidth": 768,
+    "width": 768
+  },
+  {
+    "route": "/contacto/",
+    "documentWidth": 768,
+    "width": 768
+  },
+  {
+    "route": "/",
+    "documentWidth": 1440,
+    "width": 1440
+  },
+  {
+    "route": "/formacion/",
+    "documentWidth": 1440,
+    "width": 1440
+  },
+  {
+    "route": "/tecnologia/seremiok/",
+    "documentWidth": 1440,
+    "width": 1440
+  },
+  {
+    "route": "/contacto/",
+    "documentWidth": 1440,
+    "width": 1440
+  }
+]
