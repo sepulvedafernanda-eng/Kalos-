@@ -1,4 +1,108 @@
 {
-  "categories": ["Inocuidad", "Calidad", "Auditorías", "Liderazgo", "Asuntos regulatorios", "Inteligencia artificial", "Ciberseguridad"],
-  "courses": []
+  "categories": [
+    "Inocuidad",
+    "Calidad",
+    "Auditorías",
+    "Liderazgo",
+    "Asuntos regulatorios",
+    "Inteligencia artificial",
+    "Ciberseguridad"
+  ],
+  "courses": [
+    {
+      "id": "copilot-365",
+      "category": "Inteligencia artificial",
+      "name": "IA Generativa y Microsoft 365 Copilot",
+      "description": "Productividad con IA generativa y Microsoft 365.",
+      "audience": "Profesionales y jefaturas",
+      "contents": [
+        "Diseño de prompts",
+        "Word, Excel, Outlook y PowerPoint",
+        "Verificación crítica y uso responsable"
+      ],
+      "page": "formacion/copilot",
+      "duration": "A definir en la propuesta",
+      "modality": "Sincrónica en vivo · 70% práctica / 30% fundamentos",
+      "available": true,
+      "approved": true,
+      "source": "Brochure Kalos IA y Ciberseguridad (21-12-2026), programas corporativos a medida",
+      "sence_confirmed": false
+    },
+    {
+      "id": "agentes-automatizacion",
+      "category": "Inteligencia artificial",
+      "name": "Agentes de IA y Automatizaciones",
+      "description": "Creación de agentes y flujos conectados.",
+      "audience": "Equipos TI, innovación y profesionales",
+      "contents": [
+        "Copilot Studio",
+        "Power Automate",
+        "n8n e integraciones"
+      ],
+      "page": "formacion/agentes-ia",
+      "duration": "A definir en la propuesta",
+      "modality": "Sincrónica en vivo · 70% práctica / 30% fundamentos",
+      "available": true,
+      "approved": true,
+      "source": "Brochure Kalos IA y Ciberseguridad (21-12-2026), programas corporativos a medida",
+      "sence_confirmed": false
+    },
+    {
+      "id": "ciberseguridad-inicial",
+      "category": "Ciberseguridad",
+      "name": "Ciberseguridad para el Día a Día",
+      "description": "Nivel inicial: cultura y prevención.",
+      "audience": "Todos los equipos",
+      "contents": [
+        "Phishing, fraude e ingeniería social",
+        "Contraseñas y MFA",
+        "Alertas y reporte"
+      ],
+      "page": "formacion/ciberseguridad",
+      "duration": "A definir en la propuesta",
+      "modality": "Sincrónica en vivo · 70% práctica / 30% fundamentos",
+      "available": true,
+      "approved": true,
+      "source": "Brochure Kalos IA y Ciberseguridad (21-12-2026), programas corporativos a medida",
+      "sence_confirmed": false
+    },
+    {
+      "id": "ciberseguridad-intermedio",
+      "category": "Ciberseguridad",
+      "name": "Ciberseguridad Aplicada al Trabajo",
+      "description": "Nivel intermedio: aplicación operativa.",
+      "audience": "Equipos administrativos y operativos",
+      "contents": [
+        "Accesos, correo y nube",
+        "Prevención de riesgos",
+        "Detección y respuesta inicial"
+      ],
+      "page": "formacion/ciberseguridad",
+      "duration": "A definir en la propuesta",
+      "modality": "Sincrónica en vivo · 70% práctica / 30% fundamentos",
+      "available": true,
+      "approved": true,
+      "source": "Brochure Kalos IA y Ciberseguridad (21-12-2026), programas corporativos a medida",
+      "sence_confirmed": false
+    },
+    {
+      "id": "ciberseguridad-avanzado",
+      "category": "Ciberseguridad",
+      "name": "Ciberseguridad y Riesgo Digital",
+      "description": "Nivel avanzado: gestión de riesgos.",
+      "audience": "Jefaturas y responsables de seguridad",
+      "contents": [
+        "Evaluación de riesgos",
+        "Controles, continuidad e incidentes",
+        "Requisitos ISO 27001"
+      ],
+      "page": "formacion/ciberseguridad",
+      "duration": "A definir en la propuesta",
+      "modality": "Sincrónica en vivo · 70% práctica / 30% fundamentos",
+      "available": true,
+      "approved": true,
+      "source": "Brochure Kalos IA y Ciberseguridad (21-12-2026), programas corporativos a medida",
+      "sence_confirmed": false
+    }
+  ]
 }

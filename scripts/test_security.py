@@ -68,7 +68,7 @@ class SecurityTests(unittest.TestCase):
   for page in (self.root/'site').rglob('*.html'):
    tags=Tags(page.read_text()).tags
    for tag,a in tags:
-    if tag=='link' and a.get('rel')=='canonical':self.assertTrue(a['href'].startswith('https://kalos-consultora.netlify.app/'))
-    if tag=='meta' and a.get('property')=='og:image':self.assertTrue(a['content'].startswith('https://kalos-consultora.netlify.app/'))
+    if tag=='link' and a.get('rel')=='canonical':self.assertTrue(a['href'].startswith('https://kalos.cl/'))
+    if tag=='meta' and a.get('property')=='og:image':self.assertTrue(a['content'].startswith('https://kalos.cl/'))
   self.assertNotIn('/gracias/',(self.root/'site/sitemap.xml').read_text());self.assertNotIn('/.netlify/',(self.root/'site/sitemap.xml').read_text())
 if __name__=='__main__':unittest.main(verbosity=2)

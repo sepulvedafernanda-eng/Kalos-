@@ -3,6 +3,7 @@ No network calls, credentials, webhooks, or active automation. Reads an event fr
 """
 import json,re,sys,uuid
 from datetime import datetime,timezone
+from pathlib import Path
 
 def normalize(event):
  data=event.get('data',{})
@@ -21,7 +22,7 @@ def normalize(event):
   if len(str(data.get(field,'')))>limit:raise ValueError('Field length exceeds contract: '+field)
  if email and not valid_email or phone and not valid_phone:raise ValueError('Invalid contact channel')
  service=data.get('servicio')
- if service not in ['consultoria','auditorias','asuntos-regulatorios','formacion','capacitacion','seremiok','kalostasks','tecnologia','otro']:raise ValueError('Unknown service')
+ if service not in ['consultoria','auditorias','asuntos-regulatorios','formacion','capacitacion','seremiok','kalostasks','tecnologia','otro']+[p['id'] for p in json.loads((Path(__file__).resolve().parents[1]/'content/digital-services.json').read_text())]:raise ValueError('Unknown service')
  submission_id=str(event.get('id',''))
  try:lead_id=str(uuid.UUID(str(data.get('lead_id',''))))
  except ValueError:

@@ -47,4 +47,17 @@ class PublicationTests(unittest.TestCase):
   data=json.loads((self.root/'content/products.json').read_text());data[0]['features'].append({'name':'Hidden availability test','status':'disponible','approved':True,'source':'Test','availability_confirmed':False});data[0]['development_features']=[{'name':'Roadmap test only','status':'en_desarrollo','approved':True,'source':'Test'}]
   self.save('products',data);self.run_script('build.py');text=self.page('tecnologia/seremiok');self.assertNotIn('Hidden availability test',text);self.assertIn('Roadmap test only',text);self.assertIn('En desarrollo',text)
 
+ def test_technology_and_training_routes_are_in_sitemap_and_contact_config(self):
+  self.run_script('build.py')
+  digital=json.loads((self.root/'content/digital-services.json').read_text())
+  sitemap=(self.root/'site/sitemap.xml').read_text()
+  contact=self.page('contacto')
+  for p in digital:
+   self.assertIn('https://kalos.cl/'+p['route']+'/',sitemap)
+   self.assertIn('value="'+p['id']+'"',contact)
+   self.assertIn('servicio='+p['id'],self.page(p['route']))
+   self.assertIn('/'+p['route']+'/',self.page(p['route'].split('/')[0]))
+  self.assertIn('IA Generativa y Microsoft 365 Copilot',self.page('formacion'))
+  self.assertIn('Ciberseguridad y Riesgo Digital',self.page('formacion'))
+
 if __name__=='__main__':unittest.main(verbosity=2)
