@@ -125,5 +125,51 @@
         "width": 1100
       }
     ]
+  },
+  "microbiologia-alimentaria": {
+    "src": "/images/microbiologia-alimentaria-1200.jpg",
+    "alt": "Análisis de placas de Petri en un laboratorio de microbiología de alimentos",
+    "width": 1200,
+    "height": 600,
+    "source": "Imagen ilustrativa generada con IA para KALOS; no representa una instalación, cliente o fiscalizador real",
+    "author": "Kalos SpA con asistencia de IA",
+    "license": "Recurso generado para el sitio",
+    "srcset": [
+      {
+        "src": "/images/microbiologia-alimentaria-480.jpg",
+        "width": 480
+      },
+      {
+        "src": "/images/microbiologia-alimentaria-800.jpg",
+        "width": 800
+      },
+      {
+        "src": "/images/microbiologia-alimentaria-1200.jpg",
+        "width": 1200
+      }
+    ]
+  },
+  "gestion-sanitaria-seremi": {
+    "src": "/images/gestion-sanitaria-seremi-1200.jpg",
+    "alt": "Profesional y responsable de una planta revisando antecedentes sanitarios antes de una gestión ante la autoridad",
+    "width": 1200,
+    "height": 600,
+    "source": "Imagen ilustrativa generada con IA para KALOS; no representa una instalación, cliente o fiscalizador real",
+    "author": "Kalos SpA con asistencia de IA",
+    "license": "Recurso generado para el sitio",
+    "srcset": [
+      {
+        "src": "/images/gestion-sanitaria-seremi-480.jpg",
+        "width": 480
+      },
+      {
+        "src": "/images/gestion-sanitaria-seremi-800.jpg",
+        "width": 800
+      },
+      {
+        "src": "/images/gestion-sanitaria-seremi-1200.jpg",
+        "width": 1200
+      }
+    ]
   }
 }

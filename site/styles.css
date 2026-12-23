@@ -153,3 +153,6 @@ input,textarea,select{border-color:var(--steel)}
 @media(max-width:700px){.corporate-heading h1,.page-intro h1{font-size:clamp(1.8rem,7.8vw,2.5rem)}.corporate-heading .actions{justify-content:flex-start}.corporate-heading .actions a{flex:0 1 auto;max-width:100%}.division-grid{gap:20px}.division-card figure{height:180px}.division-copy{padding:22px}.brand-wordmark strong{font-size:1.2rem}.brand img{width:39px}.brand-wordmark small{font-size:.43rem;max-width:154px}.brand{gap:9px}.header{gap:10px}.menu-toggle{padding:9px 11px}.course h3{font-size:1.28rem}}
 
 @media(min-width:1101px) and (max-width:1250px){.header nav{gap:14px;font-size:.8rem}.header{gap:16px}.brand-wordmark small{font-size:.47rem}}
+
+/* Dos imágenes documentales específicas del área regulatoria. */
+.service-photo-stack{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;min-width:0}.service-overview .service-photo-stack figure{margin:0}.service-overview .service-photo-stack figure img{width:100%;height:auto;aspect-ratio:2.12/1;object-fit:cover;object-position:center}.service-photo-stack figcaption{font-family:Arial,Helvetica,sans-serif;line-height:1.5;padding-top:7px;color:#3A424B}@media(max-width:700px){.service-photo-stack{gap:16px}.service-overview .service-photo-stack figure img{aspect-ratio:2/1}}

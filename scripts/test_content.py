@@ -82,4 +82,13 @@ class PublicationTests(unittest.TestCase):
   self.assertIn('/images/formacion.webp',home)
   self.assertIn('/images/fabrica-pasteles-1100.jpg',self.page('consultoria'))
 
+ def test_regulatory_page_uses_both_contextual_images(self):
+  self.run_script('build.py')
+  page=self.page('asuntos-regulatorios')
+  self.assertIn('class="service-photo-stack"',page)
+  self.assertIn('/images/microbiologia-alimentaria-1200.jpg',page)
+  self.assertIn('/images/gestion-sanitaria-seremi-1200.jpg',page)
+  self.assertIn('SEREMI de Salud',page)
+  self.assertNotIn('class="service-photo-stack"',self.page('consultoria'))
+
 if __name__=='__main__':unittest.main(verbosity=2)

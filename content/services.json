@@ -180,6 +180,16 @@
       ]
     ],
     "image": "laboratorio",
-    "image_alt": "Material de laboratorio utilizado en análisis y control de calidad"
+    "image_alt": "Material de laboratorio utilizado en análisis y control de calidad",
+    "images": [
+      {
+        "key": "microbiologia-alimentaria",
+        "caption": "Análisis microbiológico de alimentos"
+      },
+      {
+        "key": "gestion-sanitaria-seremi",
+        "caption": "Preparación y revisión de antecedentes para trámites ante la SEREMI de Salud"
+      }
+    ]
   }
 }
