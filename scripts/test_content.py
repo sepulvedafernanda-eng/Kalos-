@@ -87,7 +87,7 @@ class PublicationTests(unittest.TestCase):
   page=self.page('asuntos-regulatorios')
   self.assertIn('class="service-photo-stack"',page)
   self.assertIn('/images/microbiologia-alimentaria-1200.jpg',page)
-  self.assertIn('/images/gestion-sanitaria-seremi-1200.jpg',page)
+  self.assertIn('/images/gestion-sanitaria-seremi-sin-bandera-1200.jpg',page)
   self.assertIn('SEREMI de Salud',page)
   self.assertNotIn('class="service-photo-stack"',self.page('consultoria'))
 

@@ -150,7 +150,7 @@
     ]
   },
   "gestion-sanitaria-seremi": {
-    "src": "/images/gestion-sanitaria-seremi-1200.jpg",
+    "src": "/images/gestion-sanitaria-seremi-sin-bandera-1200.jpg",
     "alt": "Profesional y responsable de una planta revisando antecedentes sanitarios antes de una gestión ante la autoridad",
     "width": 1200,
     "height": 600,
@@ -159,15 +159,15 @@
     "license": "Recurso generado para el sitio",
     "srcset": [
       {
-        "src": "/images/gestion-sanitaria-seremi-480.jpg",
+        "src": "/images/gestion-sanitaria-seremi-sin-bandera-480.jpg",
         "width": 480
       },
       {
-        "src": "/images/gestion-sanitaria-seremi-800.jpg",
+        "src": "/images/gestion-sanitaria-seremi-sin-bandera-800.jpg",
         "width": 800
       },
       {
-        "src": "/images/gestion-sanitaria-seremi-1200.jpg",
+        "src": "/images/gestion-sanitaria-seremi-sin-bandera-1200.jpg",
         "width": 1200
       }
     ]
