@@ -74,4 +74,12 @@ class PublicationTests(unittest.TestCase):
   self.assertIn('Área Tecnológica',home)
   self.assertIn('class="course-actions"',self.page('formacion'))
 
+ def test_home_uses_professional_kitchen_photo_in_sanitary_area(self):
+  self.run_script('build.py')
+  home=self.page('')
+  self.assertIn('/images/cocina-profesional-1200.jpg',home)
+  self.assertIn('Área Sanitaria',home)
+  self.assertIn('/images/formacion.webp',home)
+  self.assertIn('/images/auditoria-industrial.webp',self.page('consultoria'))
+
 if __name__=='__main__':unittest.main(verbosity=2)

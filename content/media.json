@@ -79,5 +79,28 @@
         "width": 1500
       }
     ]
+  },
+  "cocina-profesional": {
+    "src": "/images/cocina-profesional-1200.jpg",
+    "alt": "Profesional de inocuidad realizando un control sanitario en una cocina de alimentación colectiva",
+    "width": 1200,
+    "height": 444,
+    "source": "Imagen ilustrativa generada con IA para KALOS; no representa una instalación o cliente real",
+    "author": "Kalos SpA con asistencia de IA",
+    "license": "Recurso generado para el sitio",
+    "srcset": [
+      {
+        "src": "/images/cocina-profesional-480.jpg",
+        "width": 480
+      },
+      {
+        "src": "/images/cocina-profesional-800.jpg",
+        "width": 800
+      },
+      {
+        "src": "/images/cocina-profesional-1200.jpg",
+        "width": 1200
+      }
+    ]
   }
 }
