@@ -46,3 +46,44 @@ footer .brand.light{color:#0b1f3a}
 .no-js form[data-turnstile=true] button[type=submit]{display:none}
 
 .digital-breadcrumb{padding-top:1.2rem;font-size:.9rem}.digital-breadcrumb a{color:inherit;text-decoration:underline}.digital-overview{align-items:start}.digital-overview .service-ownership{padding:clamp(1rem,3vw,2rem)}.business-lines h3 a{color:inherit;text-decoration:none}.business-lines h3 a:hover{text-decoration:underline}
+
+/* Iteración 5: portada común y dos áreas con igual jerarquía. */
+.corporate-hero{background:linear-gradient(145deg,#0b1f3a 0%,#142d49 100%);padding:clamp(38px,6vw,78px) 0 48px;color:#fff}
+.corporate-heading{text-align:center;max-width:940px}
+.corporate-heading h1{font-size:clamp(2.4rem,4.7vw,4.4rem);line-height:1.08;max-width:920px;margin:auto;text-wrap:balance}
+.corporate-heading p{font-size:clamp(.98rem,1.3vw,1.15rem);line-height:1.65;color:#e3eaf2;max-width:730px;margin:22px auto 0}
+.corporate-heading .actions{justify-content:center;gap:13px;margin-top:26px}
+.corporate-heading .corporate-outline{border-color:#a9bbcd;color:white;background:transparent}
+.corporate-heading .corporate-outline:hover{background:#244360}
+.corporate-heading .button.pale:hover{background:#e4eaf0;color:#0b1f3a}
+.division-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:clamp(30px,4vw,52px) auto 0}
+.division-card{background:#fff;color:#0b1f3a;min-width:0;display:flex;flex-direction:column;border-radius:6px;overflow:hidden}
+.division-card figure{height:clamp(160px,21vw,270px);overflow:hidden}
+.division-card figure img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 45%}
+.division-copy{display:flex;flex-direction:column;flex:1;padding:clamp(20px,3.2vw,42px)}
+.division-copy h2{font-size:clamp(1.85rem,3vw,2.85rem);margin-bottom:12px}
+.division-copy>p{color:#4c5b6b;margin:0;font-size:1rem;line-height:1.55}
+.division-links{display:grid;margin:20px 0 24px;gap:0}
+.division-links a{font-size:.92rem;padding:10px 24px 10px 0;border-bottom:1px solid #dce2e8;position:relative;overflow-wrap:anywhere}
+.division-links a::after{content:'→';position:absolute;right:0;color:#52667b}
+.division-copy>.button{margin-top:auto;align-self:flex-start;max-width:100%;text-align:center}
+.division-formation{padding:44px 0;background:#f1f3f5;border-bottom:1px solid #dce2e8}
+.formation-strip{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(22px,5vw,72px);align-items:center}
+.formation-strip .eyebrow{margin-bottom:13px}
+.formation-strip h2{font-size:clamp(1.8rem,2.6vw,2.7rem);max-width:640px}
+.formation-strip p:not(.eyebrow){margin-top:14px;max-width:650px}
+.formation-links{min-width:0;display:grid;gap:10px}
+.formation-links>a:not(.text-link){display:flex;justify-content:space-between;gap:10px;align-items:center;border:1px solid #c5cfd9;background:white;border-radius:3px;padding:13px 16px;font-weight:600;font-size:.9rem}
+.formation-links>.text-link{justify-self:start}
+.course-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.course{min-width:0;display:flex;flex-direction:column;padding:clamp(18px,2vw,28px);margin:0;overflow-wrap:anywhere}
+.course h3{font-size:clamp(1.3rem,1.7vw,1.65rem);line-height:1.22}
+.course .eyebrow{margin:0 0 12px}
+.course dl{margin:0}
+.course .detail-list{margin:18px 0 24px}
+.course .detail-list li{padding:10px 0}
+.course-actions{margin-top:auto;display:flex;flex-direction:column;gap:14px;align-items:stretch;padding-top:8px}
+.course-actions .text-link{align-self:flex-start}
+.course-actions .button{width:100%;text-align:center;white-space:normal;max-width:100%;padding:12px 14px;min-height:44px}
+@media(max-width:1100px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.corporate-hero{padding:34px 0 28px}.corporate-heading h1{font-size:clamp(2.15rem,8vw,2.8rem)}.corporate-heading .actions{margin-top:22px}.corporate-heading .actions a{font-size:.83rem;padding:12px 15px}.division-grid,.formation-strip,.course-grid{grid-template-columns:minmax(0,1fr)}.division-card figure{height:190px}.division-copy{padding:22px}.division-copy>.button{width:100%}.division-formation{padding:30px 0}.course{padding:20px}.course-actions{gap:12px}}
