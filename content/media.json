@@ -102,5 +102,28 @@
         "width": 1200
       }
     ]
+  },
+  "fabrica-pasteles": {
+    "src": "/images/fabrica-pasteles-1100.jpg",
+    "alt": "Equipo de producción elaborando pasteles en una fábrica con mesas de acero inoxidable y hornos industriales",
+    "width": 1100,
+    "height": 1374,
+    "source": "Imagen ilustrativa generada con IA para KALOS; no representa una instalación o cliente real",
+    "author": "Kalos SpA con asistencia de IA",
+    "license": "Recurso generado para el sitio",
+    "srcset": [
+      {
+        "src": "/images/fabrica-pasteles-480.jpg",
+        "width": 480
+      },
+      {
+        "src": "/images/fabrica-pasteles-800.jpg",
+        "width": 800
+      },
+      {
+        "src": "/images/fabrica-pasteles-1100.jpg",
+        "width": 1100
+      }
+    ]
   }
 }

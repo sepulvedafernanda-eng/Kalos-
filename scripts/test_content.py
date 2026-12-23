@@ -80,6 +80,6 @@ class PublicationTests(unittest.TestCase):
   self.assertIn('/images/cocina-profesional-1200.jpg',home)
   self.assertIn('Área Sanitaria',home)
   self.assertIn('/images/formacion.webp',home)
-  self.assertIn('/images/auditoria-industrial.webp',self.page('consultoria'))
+  self.assertIn('/images/fabrica-pasteles-1100.jpg',self.page('consultoria'))
 
 if __name__=='__main__':unittest.main(verbosity=2)
