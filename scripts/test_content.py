@@ -60,4 +60,18 @@ class PublicationTests(unittest.TestCase):
   self.assertIn('IA Generativa y Microsoft 365 Copilot',self.page('formacion'))
   self.assertIn('Ciberseguridad y Riesgo Digital',self.page('formacion'))
 
+ def test_brand_assets_and_home_divisions(self):
+  self.run_script('build.py')
+  css=(self.root/'site/styles.css').read_text()
+  home=self.page('')
+  self.assertIn('--kalos:#0B1F3A',css)
+  self.assertIn('--steel:#1C3D63',css)
+  self.assertNotIn('#b79a65',css.lower())
+  self.assertNotIn('#b39968',css.lower())
+  self.assertIn('class="brand-wordmark"',home)
+  self.assertIn('href="/styles.css?v=',home)
+  self.assertIn('Área Sanitaria',home)
+  self.assertIn('Área Tecnológica',home)
+  self.assertIn('class="course-actions"',self.page('formacion'))
+
 if __name__=='__main__':unittest.main(verbosity=2)
