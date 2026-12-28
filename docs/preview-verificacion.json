@@ -1,0 +1,50 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "bytes": 10768,
+    "noindex": "noindex, nofollow"
+  },
+  {
+    "route": "/contacto/",
+    "status": 200,
+    "bytes": 7227,
+    "noindex": "noindex, nofollow"
+  },
+  {
+    "route": "/consultoria/",
+    "status": 200,
+    "bytes": 5226,
+    "noindex": "noindex, nofollow"
+  },
+  {
+    "route": "/tecnologia/",
+    "status": 200,
+    "bytes": 5643,
+    "noindex": "noindex, nofollow"
+  },
+  {
+    "route": "/gracias/",
+    "status": 200,
+    "bytes": 4214,
+    "noindex": "noindex, nofollow"
+  },
+  {
+    "route": "/sitemap.xml",
+    "status": 200,
+    "bytes": 804,
+    "noindex": "noindex, nofollow"
+  },
+  {
+    "route": "/app.js",
+    "status": 200,
+    "bytes": 2842,
+    "noindex": "noindex, nofollow"
+  },
+  {
+    "route": "/images/industria-alimentaria.webp",
+    "status": 200,
+    "bytes": 200810,
+    "noindex": "noindex, nofollow"
+  }
+]

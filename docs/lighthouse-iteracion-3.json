@@ -1,0 +1,40 @@
+{
+  "home": {
+    "url": "http://localhost:8080/",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  },
+  "contact": {
+    "url": "http://localhost:8080/contacto/",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  },
+  "training": {
+    "url": "http://localhost:8080/formacion/",
+    "scores": {
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    }
+  },
+  "campaign": {
+    "url": "http://localhost:8080/soluciones/asesoria-seremi/",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100
+    }
+  },
+  "source": {
+    "commit": "0499ec42982a7fc1b8c17c0ee1ef0feeb6d94595",
+    "workflow": "https://github.com/sepulvedafernanda-eng/Kalos-/actions/runs/47461695711",
+    "environment": "Sitio estático en servidor local del runner GitHub Actions; no medición de la red Netlify"
+  }
+}

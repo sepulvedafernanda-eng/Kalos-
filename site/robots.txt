@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /gracias/
+Sitemap: https://kalos.cl/sitemap.xml

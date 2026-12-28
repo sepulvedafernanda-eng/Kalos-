@@ -1,0 +1,175 @@
+{
+  "auditoria-industrial": {
+    "src": "/images/auditoria-industrial.webp",
+    "alt": "Profesional inspeccionando equipos industriales con una lista de comprobación",
+    "width": 1500,
+    "height": 1000,
+    "source": "https://unsplash.com/photos/a-man-inspects-equipment-in-a-modern-factory--Wt8AyCr9i4",
+    "author": "TECNIC Bioprocess Solutions",
+    "license": "https://unsplash.com/license",
+    "srcset": [
+      {
+        "src": "/images/auditoria-industrial-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/auditoria-industrial-800.webp",
+        "width": 800
+      },
+      {
+        "src": "/images/auditoria-industrial-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/auditoria-industrial.webp",
+        "width": 1500
+      }
+    ]
+  },
+  "laboratorio": {
+    "src": "/images/laboratorio.webp",
+    "alt": "Material de laboratorio para análisis y control de calidad",
+    "width": 1500,
+    "height": 1000,
+    "source": "https://unsplash.com/photos/gKUC4TMhOiY",
+    "author": "Ousa Chea",
+    "license": "https://unsplash.com/license",
+    "srcset": [
+      {
+        "src": "/images/laboratorio-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/laboratorio-800.webp",
+        "width": 800
+      },
+      {
+        "src": "/images/laboratorio-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/laboratorio.webp",
+        "width": 1500
+      }
+    ]
+  },
+  "formacion": {
+    "src": "/images/formacion.webp",
+    "alt": "Equipo de trabajo reunido en una sesión colaborativa con computadores",
+    "width": 1500,
+    "height": 1001,
+    "source": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+    "author": "Annie Spratt",
+    "license": "https://unsplash.com/license",
+    "srcset": [
+      {
+        "src": "/images/formacion-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/formacion-800.webp",
+        "width": 800
+      },
+      {
+        "src": "/images/formacion-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/formacion.webp",
+        "width": 1500
+      }
+    ]
+  },
+  "cocina-profesional": {
+    "src": "/images/cocina-profesional-1200.jpg",
+    "alt": "Profesional de inocuidad realizando un control sanitario en una cocina de alimentación colectiva",
+    "width": 1200,
+    "height": 444,
+    "source": "Imagen ilustrativa generada con IA para KALOS; no representa una instalación o cliente real",
+    "author": "Kalos SpA con asistencia de IA",
+    "license": "Recurso generado para el sitio",
+    "srcset": [
+      {
+        "src": "/images/cocina-profesional-480.jpg",
+        "width": 480
+      },
+      {
+        "src": "/images/cocina-profesional-800.jpg",
+        "width": 800
+      },
+      {
+        "src": "/images/cocina-profesional-1200.jpg",
+        "width": 1200
+      }
+    ]
+  },
+  "fabrica-pasteles": {
+    "src": "/images/fabrica-pasteles-1100.jpg",
+    "alt": "Equipo de producción elaborando pasteles en una fábrica con mesas de acero inoxidable y hornos industriales",
+    "width": 1100,
+    "height": 1374,
+    "source": "Imagen ilustrativa generada con IA para KALOS; no representa una instalación o cliente real",
+    "author": "Kalos SpA con asistencia de IA",
+    "license": "Recurso generado para el sitio",
+    "srcset": [
+      {
+        "src": "/images/fabrica-pasteles-480.jpg",
+        "width": 480
+      },
+      {
+        "src": "/images/fabrica-pasteles-800.jpg",
+        "width": 800
+      },
+      {
+        "src": "/images/fabrica-pasteles-1100.jpg",
+        "width": 1100
+      }
+    ]
+  },
+  "microbiologia-alimentaria": {
+    "src": "/images/microbiologia-alimentaria-1200.jpg",
+    "alt": "Análisis de placas de Petri en un laboratorio de microbiología de alimentos",
+    "width": 1200,
+    "height": 600,
+    "source": "Imagen ilustrativa generada con IA para KALOS; no representa una instalación, cliente o fiscalizador real",
+    "author": "Kalos SpA con asistencia de IA",
+    "license": "Recurso generado para el sitio",
+    "srcset": [
+      {
+        "src": "/images/microbiologia-alimentaria-480.jpg",
+        "width": 480
+      },
+      {
+        "src": "/images/microbiologia-alimentaria-800.jpg",
+        "width": 800
+      },
+      {
+        "src": "/images/microbiologia-alimentaria-1200.jpg",
+        "width": 1200
+      }
+    ]
+  },
+  "gestion-sanitaria-seremi": {
+    "src": "/images/gestion-sanitaria-seremi-sin-bandera-1200.jpg",
+    "alt": "Profesional y responsable de una planta revisando antecedentes sanitarios antes de una gestión ante la autoridad",
+    "width": 1200,
+    "height": 600,
+    "source": "Imagen ilustrativa generada con IA para KALOS; no representa una instalación, cliente o fiscalizador real",
+    "author": "Kalos SpA con asistencia de IA",
+    "license": "Recurso generado para el sitio",
+    "srcset": [
+      {
+        "src": "/images/gestion-sanitaria-seremi-sin-bandera-480.jpg",
+        "width": 480
+      },
+      {
+        "src": "/images/gestion-sanitaria-seremi-sin-bandera-800.jpg",
+        "width": 800
+      },
+      {
+        "src": "/images/gestion-sanitaria-seremi-sin-bandera-1200.jpg",
+        "width": 1200
+      }
+    ]
+  }
+}
